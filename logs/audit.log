@@ -1,0 +1,79 @@
+{"ts": "2026-05-07 11:35:40", "action": "login_failed", "actor_id": null, "actor_username": null, "actor_role": null, "details": {"username": "123"}}
+{"ts": "2026-05-07 11:35:46", "action": "login_failed", "actor_id": null, "actor_username": null, "actor_role": null, "details": {"username": "etc"}}
+{"ts": "2026-05-07 11:49:17", "action": "login_success", "actor_id": 1, "actor_username": "admin", "actor_role": "admin", "details": {}}
+{"ts": "2026-05-07 11:58:28", "action": "login_success", "actor_id": 1, "actor_username": "admin", "actor_role": "admin", "details": {}}
+{"ts": "2026-05-07 11:59:18", "action": "login_success", "actor_id": 1, "actor_username": "admin", "actor_role": "admin", "details": {}}
+{"ts": "2026-05-07 11:59:48", "action": "login_failed", "actor_id": null, "actor_username": null, "actor_role": null, "details": {"username": "igor18"}}
+{"ts": "2026-05-07 11:59:53", "action": "login_failed", "actor_id": null, "actor_username": null, "actor_role": null, "details": {"username": "igor18"}}
+{"ts": "2026-05-07 12:01:24", "action": "login_success", "actor_id": 29, "actor_username": "darya1", "actor_role": "jobseeker", "details": {}}
+{"ts": "2026-05-07 12:02:11", "action": "login_failed", "actor_id": null, "actor_username": null, "actor_role": null, "details": {"username": "company25"}}
+{"ts": "2026-05-07 12:02:18", "action": "login_failed", "actor_id": null, "actor_username": null, "actor_role": null, "details": {"username": "company25"}}
+{"ts": "2026-05-07 12:02:29", "action": "login_success", "actor_id": 28, "actor_username": "company25", "actor_role": "company", "details": {}}
+{"ts": "2026-05-07 12:02:32", "action": "adaptive_match_run", "actor_id": 28, "actor_username": "company25", "actor_role": "company", "details": {"vacancy_id": 76, "candidates_count": 20, "calibration_mode": "calibrated", "sample_size": 19}}
+{"ts": "2026-05-07 12:02:43", "action": "adaptive_match_run", "actor_id": 28, "actor_username": "company25", "actor_role": "company", "details": {"vacancy_id": 76, "candidates_count": 20, "calibration_mode": "calibrated", "sample_size": 19}}
+{"ts": "2026-05-07 12:02:50", "action": "logout", "actor_id": 28, "actor_username": "company25", "actor_role": "company", "details": {}}
+{"ts": "2026-05-07 12:03:01", "action": "login_success", "actor_id": 24, "actor_username": "company21", "actor_role": "company", "details": {}}
+{"ts": "2026-05-07 12:03:03", "action": "adaptive_match_run", "actor_id": 24, "actor_username": "company21", "actor_role": "company", "details": {"vacancy_id": 63, "candidates_count": 20, "calibration_mode": "calibrated", "sample_size": 19}}
+{"ts": "2026-05-07 12:03:07", "action": "logout", "actor_id": 24, "actor_username": "company21", "actor_role": "company", "details": {}}
+{"ts": "2026-05-07 12:03:17", "action": "login_success", "actor_id": 4, "actor_username": "company", "actor_role": "company", "details": {}}
+{"ts": "2026-05-07 12:03:21", "action": "adaptive_match_run", "actor_id": 4, "actor_username": "company", "actor_role": "company", "details": {"vacancy_id": 2, "candidates_count": 20, "calibration_mode": "calibrated", "sample_size": 19}}
+{"ts": "2026-05-07 12:03:24", "action": "logout", "actor_id": 4, "actor_username": "company", "actor_role": "company", "details": {}}
+{"ts": "2026-05-07 12:03:32", "action": "login_success", "actor_id": 5, "actor_username": "company2", "actor_role": "company", "details": {}}
+{"ts": "2026-05-07 12:03:35", "action": "adaptive_match_run", "actor_id": 5, "actor_username": "company2", "actor_role": "company", "details": {"vacancy_id": 7, "candidates_count": 20, "calibration_mode": "calibrated", "sample_size": 19}}
+{"ts": "2026-05-07 12:04:10", "action": "login_failed", "actor_id": null, "actor_username": null, "actor_role": null, "details": {"username": "company5"}}
+{"ts": "2026-05-07 12:04:24", "action": "login_success", "actor_id": 8, "actor_username": "company5", "actor_role": "company", "details": {}}
+{"ts": "2026-05-07 12:04:26", "action": "adaptive_match_run", "actor_id": 8, "actor_username": "company5", "actor_role": "company", "details": {"vacancy_id": 14, "candidates_count": 20, "calibration_mode": "calibrated", "sample_size": 19}}
+{"ts": "2026-05-07 12:04:29", "action": "adaptive_match_run", "actor_id": 8, "actor_username": "company5", "actor_role": "company", "details": {"vacancy_id": 14, "candidates_count": 20, "calibration_mode": "calibrated", "sample_size": 19}}
+{"ts": "2026-05-07 12:04:30", "action": "adaptive_match_run", "actor_id": 8, "actor_username": "company5", "actor_role": "company", "details": {"vacancy_id": 14, "candidates_count": 20, "calibration_mode": "calibrated", "sample_size": 19}}
+{"ts": "2026-05-07 12:20:47", "action": "logout", "actor_id": 8, "actor_username": "company5", "actor_role": "company", "details": {}}
+{"ts": "2026-05-07 12:21:31", "action": "login_success", "actor_id": 1, "actor_username": "admin", "actor_role": "admin", "details": {}}
+{"ts": "2026-05-07 12:22:14", "action": "logout", "actor_id": 1, "actor_username": "admin", "actor_role": "admin", "details": {}}
+{"ts": "2026-05-07 12:22:22", "action": "login_failed", "actor_id": null, "actor_username": null, "actor_role": null, "details": {"username": "user"}}
+{"ts": "2026-05-07 12:23:38", "action": "login_failed", "actor_id": null, "actor_username": null, "actor_role": null, "details": {"username": "dary1"}}
+{"ts": "2026-05-07 12:23:42", "action": "login_failed", "actor_id": null, "actor_username": null, "actor_role": null, "details": {"username": "darya1"}}
+{"ts": "2026-05-07 12:23:50", "action": "login_success", "actor_id": 29, "actor_username": "darya1", "actor_role": "jobseeker", "details": {}}
+{"ts": "2026-05-07 12:25:10", "action": "logout", "actor_id": 29, "actor_username": "darya1", "actor_role": "jobseeker", "details": {}}
+{"ts": "2026-05-07 12:25:13", "action": "login_failed", "actor_id": null, "actor_username": null, "actor_role": null, "details": {"username": "etc"}}
+{"ts": "2026-05-07 12:25:20", "action": "login_failed", "actor_id": null, "actor_username": null, "actor_role": null, "details": {"username": "company1"}}
+{"ts": "2026-05-07 12:25:35", "action": "login_success", "actor_id": 4, "actor_username": "company", "actor_role": "company", "details": {}}
+{"ts": "2026-05-07 12:25:45", "action": "adaptive_match_run", "actor_id": 4, "actor_username": "company", "actor_role": "company", "details": {"vacancy_id": 2, "candidates_count": 20, "calibration_mode": "calibrated", "sample_size": 19}}
+{"ts": "2026-05-07 13:08:25", "action": "login_failed", "actor_id": null, "actor_username": null, "actor_role": null, "details": {"username": "company1"}}
+{"ts": "2026-05-07 13:08:33", "action": "login_success", "actor_id": 4, "actor_username": "company", "actor_role": "company", "details": {}}
+{"ts": "2026-05-07 13:08:35", "action": "adaptive_match_run", "actor_id": 4, "actor_username": "company", "actor_role": "company", "details": {"vacancy_id": 2, "candidates_count": 20, "calibration_mode": "calibrated", "sample_size": 19}}
+{"ts": "2026-05-07 13:36:28", "action": "logout", "actor_id": 4, "actor_username": "company", "actor_role": "company", "details": {}}
+{"ts": "2026-05-07 13:36:33", "action": "login_success", "actor_id": 1, "actor_username": "admin", "actor_role": "admin", "details": {}}
+{"ts": "2026-05-07 13:36:49", "action": "logout", "actor_id": 1, "actor_username": "admin", "actor_role": "admin", "details": {}}
+{"ts": "2026-05-07 13:36:55", "action": "login_success", "actor_id": 4, "actor_username": "company", "actor_role": "company", "details": {}}
+{"ts": "2026-05-07 13:37:00", "action": "adaptive_match_run", "actor_id": 4, "actor_username": "company", "actor_role": "company", "details": {"vacancy_id": 2, "candidates_count": 20, "calibration_mode": "calibrated", "sample_size": 19}}
+{"ts": "2026-05-07 13:37:10", "action": "logout", "actor_id": 4, "actor_username": "company", "actor_role": "company", "details": {}}
+{"ts": "2026-05-07 13:37:18", "action": "login_success", "actor_id": 29, "actor_username": "darya1", "actor_role": "jobseeker", "details": {}}
+{"ts": "2026-05-07 13:37:26", "action": "logout", "actor_id": 29, "actor_username": "darya1", "actor_role": "jobseeker", "details": {}}
+{"ts": "2026-05-07 13:37:31", "action": "login_success", "actor_id": 4, "actor_username": "company", "actor_role": "company", "details": {}}
+{"ts": "2026-05-07 13:37:37", "action": "logout", "actor_id": 4, "actor_username": "company", "actor_role": "company", "details": {}}
+{"ts": "2026-05-07 13:37:44", "action": "login_failed", "actor_id": null, "actor_username": null, "actor_role": null, "details": {"username": "darya1"}}
+{"ts": "2026-05-07 13:37:49", "action": "login_success", "actor_id": 29, "actor_username": "darya1", "actor_role": "jobseeker", "details": {}}
+{"ts": "2026-05-07 13:38:00", "action": "submit_application", "actor_id": 29, "actor_username": "darya1", "actor_role": "jobseeker", "details": {"application_id": 70, "vacancy_id": 20}}
+{"ts": "2026-05-07 13:38:04", "action": "submit_application", "actor_id": 29, "actor_username": "darya1", "actor_role": "jobseeker", "details": {"application_id": 71, "vacancy_id": 19}}
+{"ts": "2026-05-07 13:38:05", "action": "logout", "actor_id": 29, "actor_username": "darya1", "actor_role": "jobseeker", "details": {}}
+{"ts": "2026-05-07 13:38:10", "action": "login_success", "actor_id": 4, "actor_username": "company", "actor_role": "company", "details": {}}
+{"ts": "2026-05-07 13:38:15", "action": "adaptive_match_run", "actor_id": 4, "actor_username": "company", "actor_role": "company", "details": {"vacancy_id": 2, "candidates_count": 20, "calibration_mode": "calibrated", "sample_size": 19}}
+{"ts": "2026-05-07 13:38:17", "action": "logout", "actor_id": 4, "actor_username": "company", "actor_role": "company", "details": {}}
+{"ts": "2026-05-07 13:38:25", "action": "login_success", "actor_id": 29, "actor_username": "darya1", "actor_role": "jobseeker", "details": {}}
+{"ts": "2026-05-07 13:38:35", "action": "submit_application", "actor_id": 29, "actor_username": "darya1", "actor_role": "jobseeker", "details": {"application_id": 72, "vacancy_id": 68}}
+{"ts": "2026-05-07 13:38:43", "action": "submit_application", "actor_id": 29, "actor_username": "darya1", "actor_role": "jobseeker", "details": {"application_id": 73, "vacancy_id": 63}}
+{"ts": "2026-05-07 13:38:48", "action": "submit_application", "actor_id": 29, "actor_username": "darya1", "actor_role": "jobseeker", "details": {"application_id": 74, "vacancy_id": 57}}
+{"ts": "2026-05-07 13:38:55", "action": "submit_application", "actor_id": 29, "actor_username": "darya1", "actor_role": "jobseeker", "details": {"application_id": 75, "vacancy_id": 34}}
+{"ts": "2026-05-07 13:39:00", "action": "logout", "actor_id": 29, "actor_username": "darya1", "actor_role": "jobseeker", "details": {}}
+{"ts": "2026-05-07 13:39:06", "action": "login_success", "actor_id": 4, "actor_username": "company", "actor_role": "company", "details": {}}
+{"ts": "2026-05-07 13:39:09", "action": "adaptive_match_run", "actor_id": 4, "actor_username": "company", "actor_role": "company", "details": {"vacancy_id": 2, "candidates_count": 20, "calibration_mode": "calibrated", "sample_size": 19}}
+{"ts": "2026-05-07 13:39:10", "action": "logout", "actor_id": 4, "actor_username": "company", "actor_role": "company", "details": {}}
+{"ts": "2026-05-07 13:39:16", "action": "login_success", "actor_id": 29, "actor_username": "darya1", "actor_role": "jobseeker", "details": {}}
+{"ts": "2026-05-07 13:47:14", "action": "logout", "actor_id": 29, "actor_username": "darya1", "actor_role": "jobseeker", "details": {}}
+{"ts": "2026-05-07 13:47:56", "action": "login_success", "actor_id": 1, "actor_username": "admin", "actor_role": "admin", "details": {}}
+{"ts": "2026-05-07 13:48:35", "action": "logout", "actor_id": 1, "actor_username": "admin", "actor_role": "admin", "details": {}}
+{"ts": "2026-05-07 13:48:43", "action": "login_success", "actor_id": 29, "actor_username": "darya1", "actor_role": "jobseeker", "details": {}}
+{"ts": "2026-05-07 14:15:15", "action": "logout", "actor_id": 29, "actor_username": "darya1", "actor_role": "jobseeker", "details": {}}
+{"ts": "2026-05-07 14:15:22", "action": "login_success", "actor_id": 4, "actor_username": "company", "actor_role": "company", "details": {}}
+{"ts": "2026-05-07 14:15:24", "action": "adaptive_match_run", "actor_id": 4, "actor_username": "company", "actor_role": "company", "details": {"vacancy_id": 2, "candidates_count": 20, "calibration_mode": "calibrated", "sample_size": 19}}
+{"ts": "2026-05-07 16:33:34", "action": "logout", "actor_id": 4, "actor_username": "company", "actor_role": "company", "details": {}}
+{"ts": "2026-05-13 22:34:31", "action": "login_success", "actor_id": 1, "actor_username": "admin", "actor_role": "admin", "details": {}}

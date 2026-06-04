@@ -1,0 +1,4410 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "admin",
+      "role": "admin",
+      "blocked": false,
+      "full_name": "Администратор Системы"
+    },
+    {
+      "id": 2,
+      "username": "manager",
+      "password": "manager",
+      "role": "skill_manager",
+      "blocked": false,
+      "full_name": "Сидоров Михаил Викторович"
+    },
+    {
+      "id": 3,
+      "username": "manager2",
+      "password": "manager",
+      "role": "skill_manager",
+      "blocked": false,
+      "full_name": "Григорьева Татьяна Игоревна"
+    },
+    {
+      "id": 4,
+      "username": "company",
+      "password": "company",
+      "role": "company",
+      "blocked": false,
+      "company_name": "Агентство «Норд-Тех»",
+      "total_paid": 295160
+    },
+    {
+      "id": 5,
+      "username": "company2",
+      "password": "comp223",
+      "role": "company",
+      "blocked": false,
+      "company_name": "ПАО «Ромашка»",
+      "total_paid": 508859
+    },
+    {
+      "id": 6,
+      "username": "company3",
+      "password": "comp323",
+      "role": "company",
+      "blocked": false,
+      "company_name": "ООО «АркТек»",
+      "total_paid": 114862
+    },
+    {
+      "id": 7,
+      "username": "company4",
+      "password": "comp423",
+      "role": "company",
+      "blocked": false,
+      "company_name": "АО «Прогресс»",
+      "total_paid": 157342
+    },
+    {
+      "id": 8,
+      "username": "company5",
+      "password": "comp523",
+      "role": "company",
+      "blocked": false,
+      "company_name": "Группа компаний «ЭкспертЛаб»",
+      "total_paid": 368702
+    },
+    {
+      "id": 9,
+      "username": "company6",
+      "password": "comp623",
+      "role": "company",
+      "blocked": false,
+      "company_name": "Студия «СитиСолюшнс»",
+      "total_paid": 213216
+    },
+    {
+      "id": 10,
+      "username": "company7",
+      "password": "comp723",
+      "role": "company",
+      "blocked": false,
+      "company_name": "ПАО «КодФабрика»",
+      "total_paid": 153139
+    },
+    {
+      "id": 11,
+      "username": "company8",
+      "password": "comp823",
+      "role": "company",
+      "blocked": false,
+      "company_name": "ПАО «ДатаХаб»",
+      "total_paid": 165835
+    },
+    {
+      "id": 12,
+      "username": "company9",
+      "password": "comp923",
+      "role": "company",
+      "blocked": false,
+      "company_name": "АО «МегаПро»",
+      "total_paid": 291594
+    },
+    {
+      "id": 13,
+      "username": "company10",
+      "password": "comp1023",
+      "role": "company",
+      "blocked": false,
+      "company_name": "АО «ПиксельСтар»",
+      "total_paid": 258916
+    },
+    {
+      "id": 14,
+      "username": "company11",
+      "password": "comp1123",
+      "role": "company",
+      "blocked": false,
+      "company_name": "ПАО «Невские Технологии»",
+      "total_paid": 99441
+    },
+    {
+      "id": 15,
+      "username": "company12",
+      "password": "comp1223",
+      "role": "company",
+      "blocked": false,
+      "company_name": "ООО «Электрон»",
+      "total_paid": 766911
+    },
+    {
+      "id": 16,
+      "username": "company13",
+      "password": "comp1323",
+      "role": "company",
+      "blocked": false,
+      "company_name": "ООО «Меридиан»",
+      "total_paid": 168889
+    },
+    {
+      "id": 17,
+      "username": "company14",
+      "password": "comp1423",
+      "role": "company",
+      "blocked": false,
+      "company_name": "Студия «Орион»",
+      "total_paid": 188255
+    },
+    {
+      "id": 18,
+      "username": "company15",
+      "password": "comp1523",
+      "role": "company",
+      "blocked": false,
+      "company_name": "ООО «БрейнКоде»",
+      "total_paid": 651569
+    },
+    {
+      "id": 19,
+      "username": "company16",
+      "password": "comp1623",
+      "role": "company",
+      "blocked": false,
+      "company_name": "ПАО «Эталон»",
+      "total_paid": 557967
+    },
+    {
+      "id": 20,
+      "username": "company17",
+      "password": "comp1723",
+      "role": "company",
+      "blocked": false,
+      "company_name": "ПАО «ДигиталКорп»",
+      "total_paid": 764778
+    },
+    {
+      "id": 21,
+      "username": "company18",
+      "password": "comp1823",
+      "role": "company",
+      "blocked": false,
+      "company_name": "Агентство «ВижуалЛаб»",
+      "total_paid": 144871
+    },
+    {
+      "id": 22,
+      "username": "company19",
+      "password": "comp1923",
+      "role": "company",
+      "blocked": false,
+      "company_name": "ПАО «Логос»",
+      "total_paid": 92755
+    },
+    {
+      "id": 23,
+      "username": "company20",
+      "password": "comp2023",
+      "role": "company",
+      "blocked": false,
+      "company_name": "ООО «СмартЛогик»",
+      "total_paid": 0
+    },
+    {
+      "id": 24,
+      "username": "company21",
+      "password": "comp2123",
+      "role": "company",
+      "blocked": false,
+      "company_name": "Группа компаний «ФронтМастер»",
+      "total_paid": 177311
+    },
+    {
+      "id": 25,
+      "username": "company22",
+      "password": "comp2223",
+      "role": "company",
+      "blocked": false,
+      "company_name": "Студия «Гарант»",
+      "total_paid": 714111
+    },
+    {
+      "id": 26,
+      "username": "company23",
+      "password": "comp2323",
+      "role": "company",
+      "blocked": false,
+      "company_name": "Агентство «БайтЛаб»",
+      "total_paid": 0
+    },
+    {
+      "id": 27,
+      "username": "company24",
+      "password": "comp2423",
+      "role": "company",
+      "blocked": false,
+      "company_name": "ООО «Радуга»",
+      "total_paid": 0
+    },
+    {
+      "id": 28,
+      "username": "company25",
+      "password": "comp2523",
+      "role": "company",
+      "blocked": false,
+      "company_name": "Студия «АльфаДата»",
+      "total_paid": 142295
+    },
+    {
+      "id": 29,
+      "username": "darya1",
+      "password": "darya1123",
+      "role": "jobseeker",
+      "blocked": false,
+      "status": "Свободен",
+      "hired_company": null,
+      "hired_vacancy_title": null,
+      "hired_salary": 0,
+      "hired_start_date": null,
+      "hired_end_date": null,
+      "full_name": "Новикова Дарья Андреевна",
+      "inn": "570220212633",
+      "phone": "+7 (910) 317-93-73",
+      "email": "darya1@example.com",
+      "address": "г. Новосибирск, ул. Ленина, д. 118, кв. 37",
+      "passport_series": "4318",
+      "passport_number": "760652",
+      "passport_issued_by": "УФМС России по Свердловской области",
+      "passport_issue_date": "13.05.2020",
+      "skills": [
+        {
+          "name": "Agile",
+          "confirmed": false,
+          "questioned": false
+        },
+        {
+          "name": "JavaScript",
+          "confirmed": false,
+          "questioned": false
+        },
+        {
+          "name": "Коммуникабельность",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Go",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Python",
+          "confirmed": false,
+          "questioned": true
+        },
+        {
+          "name": "Аналитическое мышление",
+          "confirmed": true,
+          "questioned": false
+        }
+      ],
+      "documents": [],
+      "total_earned": 123395,
+      "work_history": [
+        {
+          "company_id": 9,
+          "company_name": "Студия «СитиСолюшнс»",
+          "vacancy_title": "Senior Frontend разработчик",
+          "start_date": "2025-08-16",
+          "end_date": "2025-11-27",
+          "planned_end": "2025-11-25",
+          "salary": 123395,
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "username": "alina2",
+      "password": "alina2123",
+      "role": "jobseeker",
+      "blocked": false,
+      "status": "Нанят",
+      "hired_company": "Агентство «БайтЛаб»",
+      "hired_vacancy_title": "Junior Java разработчик",
+      "hired_salary": 85687,
+      "hired_start_date": "2026-04-25",
+      "hired_end_date": "2026-05-25",
+      "full_name": "Морозова Алина Павловна",
+      "inn": "574539147811",
+      "phone": "+7 (903) 619-23-90",
+      "email": "alina2@example.com",
+      "address": "г. Екатеринбург, ул. Карла Либкнехта, д. 130, кв. 156",
+      "passport_series": "4629",
+      "passport_number": "039598",
+      "passport_issued_by": "ОВД Тверского района г. Москвы",
+      "passport_issue_date": "22.12.2011",
+      "skills": [
+        {
+          "name": "Agile",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Аналитическое мышление",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "C++",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Коммуникабельность",
+          "confirmed": false,
+          "questioned": false
+        },
+        {
+          "name": "Go",
+          "confirmed": false,
+          "questioned": false
+        },
+        {
+          "name": "Java",
+          "confirmed": false,
+          "questioned": true
+        }
+      ],
+      "documents": [],
+      "total_earned": 372810,
+      "work_history": [
+        {
+          "company_id": 15,
+          "company_name": "ООО «Электрон»",
+          "vacancy_title": "Системный архитектор",
+          "start_date": "2025-07-26",
+          "end_date": "2025-11-07",
+          "planned_end": "2025-11-07",
+          "salary": 195499,
+          "reviewed": false
+        },
+        {
+          "company_id": 24,
+          "company_name": "Группа компаний «ФронтМастер»",
+          "vacancy_title": "DevOps инженер",
+          "start_date": "2025-11-25",
+          "end_date": "2026-03-22",
+          "planned_end": "2026-03-20",
+          "salary": 177311,
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "username": "elena3",
+      "password": "elena3123",
+      "role": "jobseeker",
+      "blocked": false,
+      "status": "Свободен",
+      "hired_company": null,
+      "hired_vacancy_title": null,
+      "hired_salary": 0,
+      "hired_start_date": null,
+      "hired_end_date": null,
+      "full_name": "Козлова Елена Павловна",
+      "inn": "999541398225",
+      "phone": "+7 (921) 330-18-53",
+      "email": "elena3@example.com",
+      "address": "г. Москва, ул. Арбат, д. 142, кв. 59",
+      "passport_series": "4112",
+      "passport_number": "789516",
+      "passport_issued_by": "ОВД Кировского района г. Казани",
+      "passport_issue_date": "06.05.2018",
+      "skills": [
+        {
+          "name": "Rust",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "JavaScript",
+          "confirmed": false,
+          "questioned": false
+        },
+        {
+          "name": "Agile",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Аналитическое мышление",
+          "confirmed": false,
+          "questioned": true
+        },
+        {
+          "name": "C++",
+          "confirmed": true,
+          "questioned": false
+        }
+      ],
+      "documents": [],
+      "total_earned": 557744,
+      "work_history": [
+        {
+          "company_id": 5,
+          "company_name": "ПАО «Ромашка»",
+          "vacancy_title": "Project Manager",
+          "start_date": "2025-04-04",
+          "end_date": "2025-07-06",
+          "planned_end": "2025-07-05",
+          "salary": 211598,
+          "reviewed": true
+        },
+        {
+          "company_id": 5,
+          "company_name": "ПАО «Ромашка»",
+          "vacancy_title": "Аналитик данных",
+          "start_date": "2025-07-29",
+          "end_date": "2025-09-26",
+          "planned_end": "2025-09-29",
+          "salary": 203851,
+          "reviewed": true
+        },
+        {
+          "company_id": 28,
+          "company_name": "Студия «АльфаДата»",
+          "vacancy_title": "Аналитик данных",
+          "start_date": "2025-10-18",
+          "end_date": "2026-01-11",
+          "planned_end": "2026-01-09",
+          "salary": 142295,
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "username": "alekseй4",
+      "password": "alekse123",
+      "role": "jobseeker",
+      "blocked": false,
+      "status": "Свободен",
+      "hired_company": null,
+      "hired_vacancy_title": null,
+      "hired_salary": 0,
+      "hired_start_date": null,
+      "hired_end_date": null,
+      "full_name": "Петров Алексей Сергеевич",
+      "inn": "298026219547",
+      "phone": "+7 (903) 385-69-41",
+      "email": "alekseй4@example.com",
+      "address": "г. Москва, Кутузовский пр., д. 141, кв. 26",
+      "passport_series": "4616",
+      "passport_number": "063480",
+      "passport_issued_by": "ОВД Тверского района г. Москвы",
+      "passport_issue_date": "02.07.2021",
+      "skills": [
+        {
+          "name": "Аналитическое мышление",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Java",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "JavaScript",
+          "confirmed": true,
+          "questioned": false
+        }
+      ],
+      "documents": [],
+      "total_earned": 283653,
+      "work_history": [
+        {
+          "company_id": 13,
+          "company_name": "АО «ПиксельСтар»",
+          "vacancy_title": "Scrum Master",
+          "start_date": "2025-08-21",
+          "end_date": "2025-11-20",
+          "planned_end": "2025-11-19",
+          "salary": 80410,
+          "reviewed": true
+        },
+        {
+          "company_id": 4,
+          "company_name": "Агентство «Норд-Тех»",
+          "vacancy_title": "Project Manager",
+          "start_date": "2026-01-09",
+          "end_date": "2026-02-25",
+          "planned_end": "2026-02-28",
+          "salary": 203243,
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "username": "mariya5",
+      "password": "mariya123",
+      "role": "jobseeker",
+      "blocked": false,
+      "status": "Свободен",
+      "hired_company": null,
+      "hired_vacancy_title": null,
+      "hired_salary": 0,
+      "hired_start_date": null,
+      "hired_end_date": null,
+      "full_name": "Зайцева Мария Александровна",
+      "inn": "981424039274",
+      "phone": "+7 (912) 261-17-75",
+      "email": "mariya5@example.com",
+      "address": "г. Москва, Тверская ул., д. 18, кв. 153",
+      "passport_series": "4627",
+      "passport_number": "641207",
+      "passport_issued_by": "ОВД Тверского района г. Москвы",
+      "passport_issue_date": "24.06.2010",
+      "skills": [
+        {
+          "name": "Scrum",
+          "confirmed": true,
+          "questioned": false
+        }
+      ],
+      "documents": [],
+      "total_earned": 471340,
+      "work_history": [
+        {
+          "company_id": 25,
+          "company_name": "Студия «Гарант»",
+          "vacancy_title": "Тимлид разработки",
+          "start_date": "2024-09-30",
+          "end_date": "2024-12-08",
+          "planned_end": "2024-12-07",
+          "salary": 205444,
+          "reviewed": true
+        },
+        {
+          "company_id": 19,
+          "company_name": "ПАО «Эталон»",
+          "vacancy_title": "Rust разработчик",
+          "start_date": "2025-01-26",
+          "end_date": "2025-04-05",
+          "planned_end": "2025-04-05",
+          "salary": 89599,
+          "reviewed": true
+        },
+        {
+          "company_id": 19,
+          "company_name": "ПАО «Эталон»",
+          "vacancy_title": "DevOps инженер",
+          "start_date": "2025-05-01",
+          "end_date": "2025-08-20",
+          "planned_end": "2025-08-20",
+          "salary": 176297,
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "username": "natalya6",
+      "password": "nataly123",
+      "role": "jobseeker",
+      "blocked": false,
+      "status": "Свободен",
+      "hired_company": null,
+      "hired_vacancy_title": null,
+      "hired_salary": 0,
+      "hired_start_date": null,
+      "hired_end_date": null,
+      "full_name": "Морозова Наталья Александровна",
+      "inn": "955006532632",
+      "phone": "+7 (912) 108-95-80",
+      "email": "natalya6@example.com",
+      "address": "г. Екатеринбург, ул. Карла Либкнехта, д. 27, кв. 35",
+      "passport_series": "4230",
+      "passport_number": "237049",
+      "passport_issued_by": "ОВД Тверского района г. Москвы",
+      "passport_issue_date": "03.09.2013",
+      "skills": [
+        {
+          "name": "C++",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "SQL",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Go",
+          "confirmed": false,
+          "questioned": false
+        },
+        {
+          "name": "Java",
+          "confirmed": false,
+          "questioned": false
+        },
+        {
+          "name": "JavaScript",
+          "confirmed": false,
+          "questioned": false
+        }
+      ],
+      "documents": [],
+      "total_earned": 160346,
+      "work_history": [
+        {
+          "company_id": 25,
+          "company_name": "Студия «Гарант»",
+          "vacancy_title": "Аналитик данных",
+          "start_date": "2025-05-19",
+          "end_date": "2025-08-27",
+          "planned_end": "2025-08-29",
+          "salary": 160346,
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "username": "alina7",
+      "password": "alina7123",
+      "role": "jobseeker",
+      "blocked": false,
+      "status": "Свободен",
+      "hired_company": null,
+      "hired_vacancy_title": null,
+      "hired_salary": 0,
+      "hired_start_date": null,
+      "hired_end_date": null,
+      "full_name": "Кузнецова Алина Павловна",
+      "inn": "122368529068",
+      "phone": "+7 (910) 315-97-41",
+      "email": "alina7@example.com",
+      "address": "г. Нижний Новгород, ул. Большая Покровская, д. 91, кв. 200",
+      "passport_series": "4010",
+      "passport_number": "319147",
+      "passport_issued_by": "ОВД Кировского района г. Казани",
+      "passport_issue_date": "01.02.2011",
+      "skills": [
+        {
+          "name": "SQL",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Agile",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Python",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Go",
+          "confirmed": false,
+          "questioned": true
+        },
+        {
+          "name": "Scrum",
+          "confirmed": false,
+          "questioned": false
+        },
+        {
+          "name": "Аналитическое мышление",
+          "confirmed": false,
+          "questioned": true
+        }
+      ],
+      "documents": [],
+      "total_earned": 376279,
+      "work_history": [
+        {
+          "company_id": 20,
+          "company_name": "ПАО «ДигиталКорп»",
+          "vacancy_title": "Senior Frontend разработчик",
+          "start_date": "2025-04-30",
+          "end_date": "2025-06-30",
+          "planned_end": "2025-07-02",
+          "salary": 88163,
+          "reviewed": true
+        },
+        {
+          "company_id": 25,
+          "company_name": "Студия «Гарант»",
+          "vacancy_title": "Тимлид разработки",
+          "start_date": "2025-07-24",
+          "end_date": "2025-10-23",
+          "planned_end": "2025-10-24",
+          "salary": 177246,
+          "reviewed": true
+        },
+        {
+          "company_id": 20,
+          "company_name": "ПАО «ДигиталКорп»",
+          "vacancy_title": "Project Manager",
+          "start_date": "2025-12-08",
+          "end_date": "2026-02-24",
+          "planned_end": "2026-02-24",
+          "salary": 110870,
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "username": "vladimir8",
+      "password": "vladim123",
+      "role": "jobseeker",
+      "blocked": false,
+      "status": "Свободен",
+      "hired_company": null,
+      "hired_vacancy_title": null,
+      "hired_salary": 0,
+      "hired_start_date": null,
+      "hired_end_date": null,
+      "full_name": "Захаров Владимир Дмитриевич",
+      "inn": "921714197467",
+      "phone": "+7 (917) 985-18-45",
+      "email": "vladimir8@example.com",
+      "address": "г. Екатеринбург, ул. Карла Либкнехта, д. 131, кв. 103",
+      "passport_series": "4318",
+      "passport_number": "173041",
+      "passport_issued_by": "УФМС России по Свердловской области",
+      "passport_issue_date": "12.05.2022",
+      "skills": [
+        {
+          "name": "JavaScript",
+          "confirmed": false,
+          "questioned": false
+        },
+        {
+          "name": "Python",
+          "confirmed": true,
+          "questioned": false
+        }
+      ],
+      "documents": [],
+      "total_earned": 171075,
+      "work_history": [
+        {
+          "company_id": 25,
+          "company_name": "Студия «Гарант»",
+          "vacancy_title": "ML-инженер",
+          "start_date": "2024-09-14",
+          "end_date": "2024-11-04",
+          "planned_end": "2024-11-06",
+          "salary": 171075,
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "username": "mihail9",
+      "password": "mihail123",
+      "role": "jobseeker",
+      "blocked": false,
+      "status": "Свободен",
+      "hired_company": null,
+      "hired_vacancy_title": null,
+      "hired_salary": 0,
+      "hired_start_date": null,
+      "hired_end_date": null,
+      "full_name": "Зайцев Михаил Сергеевич",
+      "inn": "191921473653",
+      "phone": "+7 (915) 793-32-88",
+      "email": "mihail9@example.com",
+      "address": "г. Казань, Кремлёвская ул., д. 104, кв. 141",
+      "passport_series": "4916",
+      "passport_number": "270957",
+      "passport_issued_by": "УФМС России по г. Москве",
+      "passport_issue_date": "12.07.2011",
+      "skills": [
+        {
+          "name": "Go",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Scrum",
+          "confirmed": false,
+          "questioned": false
+        },
+        {
+          "name": "Машинное обучение",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Коммуникабельность",
+          "confirmed": false,
+          "questioned": false
+        },
+        {
+          "name": "Java",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "C++",
+          "confirmed": true,
+          "questioned": false
+        }
+      ],
+      "documents": [],
+      "total_earned": 0,
+      "work_history": []
+    },
+    {
+      "id": 38,
+      "username": "andreй10",
+      "password": "andreй123",
+      "role": "jobseeker",
+      "blocked": false,
+      "status": "Свободен",
+      "hired_company": null,
+      "hired_vacancy_title": null,
+      "hired_salary": 0,
+      "hired_start_date": null,
+      "hired_end_date": null,
+      "full_name": "Новиков Андрей Алексеевич",
+      "inn": "456442497105",
+      "phone": "+7 (921) 835-99-59",
+      "email": "andreй10@example.com",
+      "address": "г. Новосибирск, ул. Кирова, д. 63, кв. 38",
+      "passport_series": "4920",
+      "passport_number": "092381",
+      "passport_issued_by": "ОВД Тверского района г. Москвы",
+      "passport_issue_date": "08.08.2019",
+      "skills": [
+        {
+          "name": "Управление проектами",
+          "confirmed": true,
+          "questioned": false
+        }
+      ],
+      "documents": [],
+      "total_earned": 176707,
+      "work_history": [
+        {
+          "company_id": 15,
+          "company_name": "ООО «Электрон»",
+          "vacancy_title": "Бизнес-аналитик",
+          "start_date": "2025-10-20",
+          "end_date": "2026-01-30",
+          "planned_end": "2026-02-01",
+          "salary": 176707,
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "username": "igor11",
+      "password": "igor11123",
+      "role": "jobseeker",
+      "blocked": false,
+      "status": "Свободен",
+      "hired_company": null,
+      "hired_vacancy_title": null,
+      "hired_salary": 0,
+      "hired_start_date": null,
+      "hired_end_date": null,
+      "full_name": "Петров Игорь Александрович",
+      "inn": "728645911455",
+      "phone": "+7 (926) 741-40-45",
+      "email": "igor11@example.com",
+      "address": "г. Новосибирск, Красный пр., д. 183, кв. 74",
+      "passport_series": "4524",
+      "passport_number": "675858",
+      "passport_issued_by": "УФМС России по Свердловской области",
+      "passport_issue_date": "15.05.2022",
+      "skills": [
+        {
+          "name": "Машинное обучение",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Коммуникабельность",
+          "confirmed": false,
+          "questioned": false
+        }
+      ],
+      "documents": [],
+      "total_earned": 99441,
+      "work_history": [
+        {
+          "company_id": 14,
+          "company_name": "ПАО «Невские Технологии»",
+          "vacancy_title": "Junior Java разработчик",
+          "start_date": "2025-08-30",
+          "end_date": "2025-12-09",
+          "planned_end": "2025-12-10",
+          "salary": 99441,
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "username": "irina12",
+      "password": "irina1123",
+      "role": "jobseeker",
+      "blocked": false,
+      "status": "Свободен",
+      "hired_company": null,
+      "hired_vacancy_title": null,
+      "hired_salary": 0,
+      "hired_start_date": null,
+      "hired_end_date": null,
+      "full_name": "Орлова Ирина Павловна",
+      "inn": "013124340837",
+      "phone": "+7 (903) 960-69-26",
+      "email": "irina12@example.com",
+      "address": "г. Казань, ул. Баумана, д. 101, кв. 152",
+      "passport_series": "4028",
+      "passport_number": "303789",
+      "passport_issued_by": "УФМС России по Свердловской области",
+      "passport_issue_date": "18.12.2021",
+      "skills": [
+        {
+          "name": "Аналитическое мышление",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Scrum",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "JavaScript",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Управление проектами",
+          "confirmed": false,
+          "questioned": false
+        },
+        {
+          "name": "Лидерство",
+          "confirmed": false,
+          "questioned": false
+        }
+      ],
+      "documents": [],
+      "total_earned": 311669,
+      "work_history": [
+        {
+          "company_id": 20,
+          "company_name": "ПАО «ДигиталКорп»",
+          "vacancy_title": "Frontend разработчик",
+          "start_date": "2025-08-31",
+          "end_date": "2025-11-15",
+          "planned_end": "2025-11-05",
+          "salary": 159724,
+          "reviewed": false
+        },
+        {
+          "company_id": 12,
+          "company_name": "АО «МегаПро»",
+          "vacancy_title": "C++ разработчик",
+          "start_date": "2025-12-05",
+          "end_date": "2026-03-01",
+          "planned_end": "2026-02-04",
+          "salary": 151945,
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "username": "alekseй13",
+      "password": "alekse123",
+      "role": "jobseeker",
+      "blocked": false,
+      "status": "Свободен",
+      "hired_company": null,
+      "hired_vacancy_title": null,
+      "hired_salary": 0,
+      "hired_start_date": null,
+      "hired_end_date": null,
+      "full_name": "Петров Алексей Викторович",
+      "inn": "140323737820",
+      "phone": "+7 (925) 896-30-49",
+      "email": "alekseй13@example.com",
+      "address": "г. Москва, ул. Арбат, д. 7, кв. 80",
+      "passport_series": "4027",
+      "passport_number": "092090",
+      "passport_issued_by": "ОВД Тверского района г. Москвы",
+      "passport_issue_date": "08.04.2010",
+      "skills": [
+        {
+          "name": "SQL",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "JavaScript",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Машинное обучение",
+          "confirmed": false,
+          "questioned": false
+        },
+        {
+          "name": "Управление проектами",
+          "confirmed": false,
+          "questioned": false
+        },
+        {
+          "name": "Java",
+          "confirmed": true,
+          "questioned": false
+        }
+      ],
+      "documents": [],
+      "total_earned": 91917,
+      "work_history": [
+        {
+          "company_id": 4,
+          "company_name": "Агентство «Норд-Тех»",
+          "vacancy_title": "Java разработчик",
+          "start_date": "2025-10-12",
+          "end_date": "2026-02-07",
+          "planned_end": "2026-02-07",
+          "salary": 91917,
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "username": "nikolaй14",
+      "password": "nikola123",
+      "role": "jobseeker",
+      "blocked": false,
+      "status": "Свободен",
+      "hired_company": null,
+      "hired_vacancy_title": null,
+      "hired_salary": 0,
+      "hired_start_date": null,
+      "hired_end_date": null,
+      "full_name": "Степанов Николай Алексеевич",
+      "inn": "066178619734",
+      "phone": "+7 (912) 893-71-69",
+      "email": "nikolaй14@example.com",
+      "address": "г. Новосибирск, ул. Ленина, д. 152, кв. 69",
+      "passport_series": "4512",
+      "passport_number": "538819",
+      "passport_issued_by": "УФМС России по Свердловской области",
+      "passport_issue_date": "23.03.2016",
+      "skills": [
+        {
+          "name": "Лидерство",
+          "confirmed": false,
+          "questioned": true
+        },
+        {
+          "name": "Agile",
+          "confirmed": true,
+          "questioned": false
+        }
+      ],
+      "documents": [],
+      "total_earned": 133483,
+      "work_history": [
+        {
+          "company_id": 19,
+          "company_name": "ПАО «Эталон»",
+          "vacancy_title": "Тимлид разработки",
+          "start_date": "2025-04-04",
+          "end_date": "2025-06-29",
+          "planned_end": "2025-07-01",
+          "salary": 133483,
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "username": "anna15",
+      "password": "anna15123",
+      "role": "jobseeker",
+      "blocked": false,
+      "status": "Нанят",
+      "hired_company": "ПАО «ДатаХаб»",
+      "hired_vacancy_title": "Аналитик данных",
+      "hired_salary": 198696,
+      "hired_start_date": "2026-04-03",
+      "hired_end_date": "2026-08-01",
+      "full_name": "Морозова Анна Ивановна",
+      "inn": "824630812738",
+      "phone": "+7 (926) 666-77-54",
+      "email": "anna15@example.com",
+      "address": "г. Новосибирск, ул. Ленина, д. 141, кв. 85",
+      "passport_series": "4427",
+      "passport_number": "090747",
+      "passport_issued_by": "УФМС России по Свердловской области",
+      "passport_issue_date": "21.12.2017",
+      "skills": [
+        {
+          "name": "Аналитическое мышление",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Python",
+          "confirmed": false,
+          "questioned": false
+        },
+        {
+          "name": "Java",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "C++",
+          "confirmed": true,
+          "questioned": false
+        }
+      ],
+      "documents": [],
+      "total_earned": 315951,
+      "work_history": [
+        {
+          "company_id": 18,
+          "company_name": "ООО «БрейнКоде»",
+          "vacancy_title": "Senior Java разработчик",
+          "start_date": "2025-07-02",
+          "end_date": "2025-10-13",
+          "planned_end": "2025-10-12",
+          "salary": 150116,
+          "reviewed": false
+        },
+        {
+          "company_id": 11,
+          "company_name": "ПАО «ДатаХаб»",
+          "vacancy_title": "Senior Frontend разработчик",
+          "start_date": "2025-11-23",
+          "end_date": "2026-03-18",
+          "planned_end": "2026-03-21",
+          "salary": 165835,
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "username": "tatyana16",
+      "password": "tatyan123",
+      "role": "jobseeker",
+      "blocked": false,
+      "status": "Свободен",
+      "hired_company": null,
+      "hired_vacancy_title": null,
+      "hired_salary": 0,
+      "hired_start_date": null,
+      "hired_end_date": null,
+      "full_name": "Никитина Татьяна Ивановна",
+      "inn": "211157124795",
+      "phone": "+7 (925) 510-72-19",
+      "email": "tatyana16@example.com",
+      "address": "г. Казань, ул. Баумана, д. 39, кв. 39",
+      "passport_series": "4413",
+      "passport_number": "823371",
+      "passport_issued_by": "ОВД Тверского района г. Москвы",
+      "passport_issue_date": "02.09.2014",
+      "skills": [
+        {
+          "name": "SQL",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Коммуникабельность",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Управление проектами",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Java",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Python",
+          "confirmed": false,
+          "questioned": true
+        },
+        {
+          "name": "C++",
+          "confirmed": true,
+          "questioned": false
+        }
+      ],
+      "documents": [],
+      "total_earned": 92755,
+      "work_history": [
+        {
+          "company_id": 22,
+          "company_name": "ПАО «Логос»",
+          "vacancy_title": "Data Scientist",
+          "start_date": "2025-07-15",
+          "end_date": "2025-09-04",
+          "planned_end": "2025-09-04",
+          "salary": 92755,
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "username": "alekseй17",
+      "password": "alekse123",
+      "role": "jobseeker",
+      "blocked": false,
+      "status": "Свободен",
+      "hired_company": null,
+      "hired_vacancy_title": null,
+      "hired_salary": 0,
+      "hired_start_date": null,
+      "hired_end_date": null,
+      "full_name": "Новиков Алексей Алексеевич",
+      "inn": "176725448936",
+      "phone": "+7 (925) 803-39-43",
+      "email": "alekseй17@example.com",
+      "address": "г. Нижний Новгород, ул. Большая Покровская, д. 109, кв. 30",
+      "passport_series": "4913",
+      "passport_number": "922611",
+      "passport_issued_by": "ОВД Тверского района г. Москвы",
+      "passport_issue_date": "06.01.2016",
+      "skills": [
+        {
+          "name": "Лидерство",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Scrum",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Управление проектами",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "C++",
+          "confirmed": false,
+          "questioned": true
+        }
+      ],
+      "documents": [],
+      "total_earned": 477435,
+      "work_history": [
+        {
+          "company_id": 5,
+          "company_name": "ПАО «Ромашка»",
+          "vacancy_title": "Project Manager",
+          "start_date": "2025-04-29",
+          "end_date": "2025-08-22",
+          "planned_end": "2025-08-24",
+          "salary": 93410,
+          "reviewed": true
+        },
+        {
+          "company_id": 16,
+          "company_name": "ООО «Меридиан»",
+          "vacancy_title": "Data Scientist",
+          "start_date": "2025-09-12",
+          "end_date": "2026-01-06",
+          "planned_end": "2026-01-06",
+          "salary": 168889,
+          "reviewed": true
+        },
+        {
+          "company_id": 18,
+          "company_name": "ООО «БрейнКоде»",
+          "vacancy_title": "Frontend разработчик",
+          "start_date": "2026-02-23",
+          "end_date": "2026-04-26",
+          "planned_end": "2026-04-26",
+          "salary": 215136,
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "username": "igor18",
+      "password": "igor18123",
+      "role": "jobseeker",
+      "blocked": false,
+      "status": "Свободен",
+      "hired_company": null,
+      "hired_vacancy_title": null,
+      "hired_salary": 0,
+      "hired_start_date": null,
+      "hired_end_date": null,
+      "full_name": "Попов Игорь Иванович",
+      "inn": "801375216695",
+      "phone": "+7 (925) 581-54-62",
+      "email": "igor18@example.com",
+      "address": "г. Екатеринбург, пр. Ленина, д. 172, кв. 27",
+      "passport_series": "4724",
+      "passport_number": "004320",
+      "passport_issued_by": "ОВД Кировского района г. Казани",
+      "passport_issue_date": "19.01.2022",
+      "skills": [
+        {
+          "name": "Машинное обучение",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "C++",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Scrum",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Python",
+          "confirmed": false,
+          "questioned": true
+        },
+        {
+          "name": "SQL",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Управление проектами",
+          "confirmed": false,
+          "questioned": false
+        }
+      ],
+      "documents": [],
+      "total_earned": 486492,
+      "work_history": [
+        {
+          "company_id": 19,
+          "company_name": "ПАО «Эталон»",
+          "vacancy_title": "Системный архитектор",
+          "start_date": "2025-02-03",
+          "end_date": "2025-05-21",
+          "planned_end": "2025-05-19",
+          "salary": 158588,
+          "reviewed": false
+        },
+        {
+          "company_id": 12,
+          "company_name": "АО «МегаПро»",
+          "vacancy_title": "Junior Java разработчик",
+          "start_date": "2025-07-05",
+          "end_date": "2025-08-23",
+          "planned_end": "2025-08-25",
+          "salary": 139649,
+          "reviewed": true
+        },
+        {
+          "company_id": 17,
+          "company_name": "Студия «Орион»",
+          "vacancy_title": "Frontend разработчик",
+          "start_date": "2025-09-27",
+          "end_date": "2025-12-06",
+          "planned_end": "2025-12-07",
+          "salary": 188255,
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "username": "nikolaй19",
+      "password": "nikola123",
+      "role": "jobseeker",
+      "blocked": false,
+      "status": "Свободен",
+      "hired_company": null,
+      "hired_vacancy_title": null,
+      "hired_salary": 0,
+      "hired_start_date": null,
+      "hired_end_date": null,
+      "full_name": "Орлов Николай Олегович",
+      "inn": "298543394596",
+      "phone": "+7 (921) 826-30-49",
+      "email": "nikolaй19@example.com",
+      "address": "г. Казань, ул. Баумана, д. 142, кв. 105",
+      "passport_series": "4824",
+      "passport_number": "413767",
+      "passport_issued_by": "УФМС России по г. Москве",
+      "passport_issue_date": "09.09.2012",
+      "skills": [
+        {
+          "name": "Управление проектами",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Лидерство",
+          "confirmed": false,
+          "questioned": true
+        },
+        {
+          "name": "Машинное обучение",
+          "confirmed": false,
+          "questioned": false
+        }
+      ],
+      "documents": [],
+      "total_earned": 467072,
+      "work_history": [
+        {
+          "company_id": 20,
+          "company_name": "ПАО «ДигиталКорп»",
+          "vacancy_title": "Project Manager",
+          "start_date": "2025-03-03",
+          "end_date": "2025-05-08",
+          "planned_end": "2025-05-09",
+          "salary": 162248,
+          "reviewed": false
+        },
+        {
+          "company_id": 10,
+          "company_name": "ПАО «КодФабрика»",
+          "vacancy_title": "Go разработчик",
+          "start_date": "2025-06-22",
+          "end_date": "2025-10-16",
+          "planned_end": "2025-10-16",
+          "salary": 153139,
+          "reviewed": false
+        },
+        {
+          "company_id": 15,
+          "company_name": "ООО «Электрон»",
+          "vacancy_title": "Бизнес-аналитик",
+          "start_date": "2025-11-30",
+          "end_date": "2026-02-21",
+          "planned_end": "2026-02-19",
+          "salary": 151685,
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "username": "yuliya20",
+      "password": "yuliya123",
+      "role": "jobseeker",
+      "blocked": false,
+      "status": "Нанят",
+      "hired_company": "ПАО «Ромашка»",
+      "hired_vacancy_title": "Frontend разработчик",
+      "hired_salary": 137038,
+      "hired_start_date": "2026-04-14",
+      "hired_end_date": "2026-05-29",
+      "full_name": "Кузнецова Юлия Александровна",
+      "inn": "619274444115",
+      "phone": "+7 (921) 814-40-83",
+      "email": "yuliya20@example.com",
+      "address": "г. Новосибирск, Красный пр., д. 199, кв. 106",
+      "passport_series": "4212",
+      "passport_number": "274958",
+      "passport_issued_by": "ОВД Центрального района г. Санкт-Петербурга",
+      "passport_issue_date": "24.05.2019",
+      "skills": [
+        {
+          "name": "Коммуникабельность",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Управление проектами",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "SQL",
+          "confirmed": false,
+          "questioned": false
+        },
+        {
+          "name": "Аналитическое мышление",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Agile",
+          "confirmed": false,
+          "questioned": true
+        }
+      ],
+      "documents": [],
+      "total_earned": 288261,
+      "work_history": [
+        {
+          "company_id": 15,
+          "company_name": "ООО «Электрон»",
+          "vacancy_title": "Тимлид разработки",
+          "start_date": "2025-09-23",
+          "end_date": "2026-01-08",
+          "planned_end": "2026-01-07",
+          "salary": 147225,
+          "reviewed": true
+        },
+        {
+          "company_id": 20,
+          "company_name": "ПАО «ДигиталКорп»",
+          "vacancy_title": "Go разработчик",
+          "start_date": "2026-03-06",
+          "end_date": "2026-04-28",
+          "planned_end": "2026-04-26",
+          "salary": 141036,
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "username": "alina21",
+      "password": "alina2123",
+      "role": "jobseeker",
+      "blocked": false,
+      "status": "Свободен",
+      "hired_company": null,
+      "hired_vacancy_title": null,
+      "hired_salary": 0,
+      "hired_start_date": null,
+      "hired_end_date": null,
+      "full_name": "Соловьёва Алина Викторовна",
+      "inn": "368940558845",
+      "phone": "+7 (917) 332-21-65",
+      "email": "alina21@example.com",
+      "address": "г. Москва, Профсоюзная ул., д. 181, кв. 26",
+      "passport_series": "4710",
+      "passport_number": "746149",
+      "passport_issued_by": "ОВД Центрального района г. Санкт-Петербурга",
+      "passport_issue_date": "20.12.2016",
+      "skills": [
+        {
+          "name": "Java",
+          "confirmed": false,
+          "questioned": false
+        },
+        {
+          "name": "Go",
+          "confirmed": false,
+          "questioned": true
+        },
+        {
+          "name": "Коммуникабельность",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Agile",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Rust",
+          "confirmed": false,
+          "questioned": false
+        },
+        {
+          "name": "Аналитическое мышление",
+          "confirmed": true,
+          "questioned": false
+        }
+      ],
+      "documents": [],
+      "total_earned": 388018,
+      "work_history": [
+        {
+          "company_id": 13,
+          "company_name": "АО «ПиксельСтар»",
+          "vacancy_title": "Junior Java разработчик",
+          "start_date": "2025-05-22",
+          "end_date": "2025-07-14",
+          "planned_end": "2025-07-17",
+          "salary": 95509,
+          "reviewed": false
+        },
+        {
+          "company_id": 9,
+          "company_name": "Студия «СитиСолюшнс»",
+          "vacancy_title": "Аналитик данных",
+          "start_date": "2025-08-29",
+          "end_date": "2025-10-14",
+          "planned_end": "2025-10-14",
+          "salary": 89821,
+          "reviewed": false
+        },
+        {
+          "company_id": 8,
+          "company_name": "Группа компаний «ЭкспертЛаб»",
+          "vacancy_title": "QA инженер",
+          "start_date": "2025-11-29",
+          "end_date": "2026-02-17",
+          "planned_end": "2026-02-16",
+          "salary": 202688,
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "username": "mariya22",
+      "password": "mariya123",
+      "role": "jobseeker",
+      "blocked": false,
+      "status": "Нанят",
+      "hired_company": "ПАО «Эталон»",
+      "hired_vacancy_title": "Аналитик данных",
+      "hired_salary": 135096,
+      "hired_start_date": "2026-04-19",
+      "hired_end_date": "2026-06-03",
+      "full_name": "Новикова Мария Сергеевна",
+      "inn": "303424611636",
+      "phone": "+7 (917) 754-64-98",
+      "email": "mariya22@example.com",
+      "address": "г. Екатеринбург, пр. Ленина, д. 78, кв. 51",
+      "passport_series": "4728",
+      "passport_number": "142208",
+      "passport_issued_by": "ОВД Центрального района г. Санкт-Петербурга",
+      "passport_issue_date": "22.09.2012",
+      "skills": [
+        {
+          "name": "Управление проектами",
+          "confirmed": false,
+          "questioned": true
+        }
+      ],
+      "documents": [],
+      "total_earned": 343076,
+      "work_history": [
+        {
+          "company_id": 20,
+          "company_name": "ПАО «ДигиталКорп»",
+          "vacancy_title": "ML-инженер",
+          "start_date": "2025-03-29",
+          "end_date": "2025-06-30",
+          "planned_end": "2025-07-03",
+          "salary": 102737,
+          "reviewed": true
+        },
+        {
+          "company_id": 13,
+          "company_name": "АО «ПиксельСтар»",
+          "vacancy_title": "Системный архитектор",
+          "start_date": "2025-08-05",
+          "end_date": "2025-10-19",
+          "planned_end": "2025-10-22",
+          "salary": 82997,
+          "reviewed": true
+        },
+        {
+          "company_id": 7,
+          "company_name": "АО «Прогресс»",
+          "vacancy_title": "Junior Java разработчик",
+          "start_date": "2025-12-17",
+          "end_date": "2026-03-17",
+          "planned_end": "2026-03-19",
+          "salary": 157342,
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "username": "alekseй23",
+      "password": "alekse123",
+      "role": "jobseeker",
+      "blocked": false,
+      "status": "Свободен",
+      "hired_company": null,
+      "hired_vacancy_title": null,
+      "hired_salary": 0,
+      "hired_start_date": null,
+      "hired_end_date": null,
+      "full_name": "Соловьёв Алексей Алексеевич",
+      "inn": "332608308799",
+      "phone": "+7 (912) 997-56-77",
+      "email": "alekseй23@example.com",
+      "address": "г. Казань, Кремлёвская ул., д. 43, кв. 66",
+      "passport_series": "4719",
+      "passport_number": "728212",
+      "passport_issued_by": "УФМС России по г. Москве",
+      "passport_issue_date": "21.02.2020",
+      "skills": [
+        {
+          "name": "Python",
+          "confirmed": false,
+          "questioned": false
+        },
+        {
+          "name": "C++",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Управление проектами",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Машинное обучение",
+          "confirmed": false,
+          "questioned": false
+        },
+        {
+          "name": "Scrum",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Go",
+          "confirmed": true,
+          "questioned": false
+        }
+      ],
+      "documents": [],
+      "total_earned": 501815,
+      "work_history": [
+        {
+          "company_id": 21,
+          "company_name": "Агентство «ВижуалЛаб»",
+          "vacancy_title": "C++ разработчик",
+          "start_date": "2024-10-11",
+          "end_date": "2024-12-03",
+          "planned_end": "2024-12-05",
+          "salary": 144871,
+          "reviewed": true
+        },
+        {
+          "company_id": 8,
+          "company_name": "Группа компаний «ЭкспертЛаб»",
+          "vacancy_title": "Senior Frontend разработчик",
+          "start_date": "2025-01-21",
+          "end_date": "2025-05-11",
+          "planned_end": "2025-05-12",
+          "salary": 166014,
+          "reviewed": true
+        },
+        {
+          "company_id": 18,
+          "company_name": "ООО «БрейнКоде»",
+          "vacancy_title": "Системный архитектор",
+          "start_date": "2025-06-21",
+          "end_date": "2025-10-14",
+          "planned_end": "2025-10-15",
+          "salary": 95135,
+          "reviewed": true
+        },
+        {
+          "company_id": 15,
+          "company_name": "ООО «Электрон»",
+          "vacancy_title": "Java разработчик",
+          "start_date": "2025-11-25",
+          "end_date": "2026-01-16",
+          "planned_end": "2026-01-17",
+          "salary": 95795,
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "username": "maksim24",
+      "password": "maksim123",
+      "role": "jobseeker",
+      "blocked": false,
+      "status": "Свободен",
+      "hired_company": null,
+      "hired_vacancy_title": null,
+      "hired_salary": 0,
+      "hired_start_date": null,
+      "hired_end_date": null,
+      "full_name": "Соловьёв Максим Иванович",
+      "inn": "731919879983",
+      "phone": "+7 (917) 764-62-24",
+      "email": "maksim24@example.com",
+      "address": "г. Санкт-Петербург, Невский пр., д. 10, кв. 78",
+      "passport_series": "4610",
+      "passport_number": "213723",
+      "passport_issued_by": "ОВД Центрального района г. Санкт-Петербурга",
+      "passport_issue_date": "04.11.2013",
+      "skills": [
+        {
+          "name": "Python",
+          "confirmed": false,
+          "questioned": true
+        },
+        {
+          "name": "Scrum",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Agile",
+          "confirmed": true,
+          "questioned": false
+        },
+        {
+          "name": "Go",
+          "confirmed": false,
+          "questioned": false
+        }
+      ],
+      "documents": [],
+      "total_earned": 306044,
+      "work_history": [
+        {
+          "company_id": 6,
+          "company_name": "ООО «АркТек»",
+          "vacancy_title": "Бизнес-аналитик",
+          "start_date": "2025-04-24",
+          "end_date": "2025-07-24",
+          "planned_end": "2025-07-22",
+          "salary": 114862,
+          "reviewed": false
+        },
+        {
+          "company_id": 18,
+          "company_name": "ООО «БрейнКоде»",
+          "vacancy_title": "Бизнес-аналитик",
+          "start_date": "2025-08-27",
+          "end_date": "2025-12-17",
+          "planned_end": "2025-12-18",
+          "salary": 191182,
+          "reviewed": true
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "username": "alekseй25",
+      "password": "alekse123",
+      "role": "jobseeker",
+      "blocked": true,
+      "status": "Свободен",
+      "hired_company": null,
+      "hired_vacancy_title": null,
+      "hired_salary": 0,
+      "hired_start_date": null,
+      "hired_end_date": null,
+      "full_name": "Кузнецов Алексей Алексеевич",
+      "inn": "814679471404",
+      "phone": "+7 (925) 968-68-21",
+      "email": "alekseй25@example.com",
+      "address": "г. Нижний Новгород, ул. Большая Покровская, д. 165, кв. 164",
+      "passport_series": "4618",
+      "passport_number": "034980",
+      "passport_issued_by": "ОВД Центрального района г. Санкт-Петербурга",
+      "passport_issue_date": "18.11.2015",
+      "skills": [
+        {
+          "name": "Rust",
+          "confirmed": true,
+          "questioned": false
+        }
+      ],
+      "documents": [],
+      "total_earned": 0,
+      "work_history": []
+    }
+  ],
+  "next_id": 54,
+  "available_skills": [
+    "Python",
+    "Java",
+    "SQL",
+    "JavaScript",
+    "C++",
+    "Go",
+    "Rust",
+    "Управление проектами",
+    "Agile",
+    "Scrum",
+    "Коммуникабельность",
+    "Лидерство",
+    "Аналитическое мышление",
+    "Машинное обучение"
+  ],
+  "vacancies": [
+    {
+      "id": 1,
+      "company_id": 4,
+      "title": "Python разработчик",
+      "description": "Агентство «Норд-Тех» ищет специалиста на позицию «Python разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Аналитическое мышление"
+      ],
+      "active": false,
+      "price": 126629,
+      "duration_days": 45,
+      "created_at": "2026-02-01"
+    },
+    {
+      "id": 2,
+      "company_id": 4,
+      "title": "Системный архитектор",
+      "description": "Агентство «Норд-Тех» ищет специалиста на позицию «Системный архитектор». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Java",
+        "C++",
+        "Лидерство",
+        "SQL"
+      ],
+      "active": true,
+      "price": 206896,
+      "duration_days": 120,
+      "created_at": "2026-04-08"
+    },
+    {
+      "id": 3,
+      "company_id": 4,
+      "title": "C++ разработчик",
+      "description": "Агентство «Норд-Тех» ищет специалиста на позицию «C++ разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "C++",
+        "SQL"
+      ],
+      "active": true,
+      "price": 196858,
+      "duration_days": 45,
+      "created_at": "2026-04-22"
+    },
+    {
+      "id": 4,
+      "company_id": 4,
+      "title": "ML-инженер",
+      "description": "Агентство «Норд-Тех» ищет специалиста на позицию «ML-инженер». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Python",
+        "Машинное обучение",
+        "Аналитическое мышление"
+      ],
+      "active": false,
+      "price": 139340,
+      "duration_days": 30,
+      "created_at": "2026-03-18"
+    },
+    {
+      "id": 5,
+      "company_id": 5,
+      "title": "Frontend разработчик",
+      "description": "ПАО «Ромашка» ищет специалиста на позицию «Frontend разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "JavaScript",
+        "Коммуникабельность"
+      ],
+      "active": false,
+      "price": 137038,
+      "duration_days": 45,
+      "created_at": "2026-04-13"
+    },
+    {
+      "id": 6,
+      "company_id": 5,
+      "title": "Senior Java разработчик",
+      "description": "ПАО «Ромашка» ищет специалиста на позицию «Senior Java разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Java",
+        "SQL",
+        "Аналитическое мышление"
+      ],
+      "active": false,
+      "price": 266646,
+      "duration_days": 30,
+      "created_at": "2026-01-17"
+    },
+    {
+      "id": 7,
+      "company_id": 5,
+      "title": "Data Scientist",
+      "description": "ПАО «Ромашка» ищет специалиста на позицию «Data Scientist». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Python",
+        "Машинное обучение",
+        "SQL"
+      ],
+      "active": true,
+      "price": 151186,
+      "duration_days": 45,
+      "created_at": "2026-01-03"
+    },
+    {
+      "id": 8,
+      "company_id": 6,
+      "title": "Senior Python разработчик",
+      "description": "ООО «АркТек» ищет специалиста на позицию «Senior Python разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Машинное обучение"
+      ],
+      "active": false,
+      "price": 196614,
+      "duration_days": 30,
+      "created_at": "2026-03-09"
+    },
+    {
+      "id": 9,
+      "company_id": 6,
+      "title": "Java разработчик",
+      "description": "ООО «АркТек» ищет специалиста на позицию «Java разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Java",
+        "SQL"
+      ],
+      "active": true,
+      "price": 182422,
+      "duration_days": 120,
+      "created_at": "2026-02-16"
+    },
+    {
+      "id": 10,
+      "company_id": 6,
+      "title": "Системный архитектор",
+      "description": "ООО «АркТек» ищет специалиста на позицию «Системный архитектор». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Java",
+        "C++",
+        "Лидерство",
+        "SQL"
+      ],
+      "active": true,
+      "price": 194293,
+      "duration_days": 120,
+      "created_at": "2026-01-29"
+    },
+    {
+      "id": 11,
+      "company_id": 7,
+      "title": "QA инженер",
+      "description": "АО «Прогресс» ищет специалиста на позицию «QA инженер». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Аналитическое мышление",
+        "SQL"
+      ],
+      "active": true,
+      "price": 159535,
+      "duration_days": 30,
+      "created_at": "2026-01-04"
+    },
+    {
+      "id": 12,
+      "company_id": 7,
+      "title": "DevOps инженер",
+      "description": "АО «Прогресс» ищет специалиста на позицию «DevOps инженер». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Go",
+        "Python",
+        "SQL"
+      ],
+      "active": true,
+      "price": 172640,
+      "duration_days": 90,
+      "created_at": "2026-01-14"
+    },
+    {
+      "id": 13,
+      "company_id": 8,
+      "title": "Тимлид разработки",
+      "description": "Группа компаний «ЭкспертЛаб» ищет специалиста на позицию «Тимлид разработки». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Python",
+        "Лидерство",
+        "Управление проектами"
+      ],
+      "active": false,
+      "price": 189632,
+      "duration_days": 120,
+      "created_at": "2026-02-11"
+    },
+    {
+      "id": 14,
+      "company_id": 8,
+      "title": "Frontend разработчик",
+      "description": "Группа компаний «ЭкспертЛаб» ищет специалиста на позицию «Frontend разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "JavaScript",
+        "Коммуникабельность"
+      ],
+      "active": true,
+      "price": 128609,
+      "duration_days": 120,
+      "created_at": "2026-03-21"
+    },
+    {
+      "id": 15,
+      "company_id": 8,
+      "title": "Бизнес-аналитик",
+      "description": "Группа компаний «ЭкспертЛаб» ищет специалиста на позицию «Бизнес-аналитик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "SQL",
+        "Аналитическое мышление",
+        "Коммуникабельность"
+      ],
+      "active": true,
+      "price": 162622,
+      "duration_days": 120,
+      "created_at": "2026-03-18"
+    },
+    {
+      "id": 16,
+      "company_id": 8,
+      "title": "Аналитик данных",
+      "description": "Группа компаний «ЭкспертЛаб» ищет специалиста на позицию «Аналитик данных». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "SQL",
+        "Python",
+        "Аналитическое мышление"
+      ],
+      "active": true,
+      "price": 179469,
+      "duration_days": 30,
+      "created_at": "2026-02-25"
+    },
+    {
+      "id": 17,
+      "company_id": 9,
+      "title": "Senior Java разработчик",
+      "description": "Студия «СитиСолюшнс» ищет специалиста на позицию «Senior Java разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Java",
+        "SQL",
+        "Аналитическое мышление"
+      ],
+      "active": false,
+      "price": 265814,
+      "duration_days": 120,
+      "created_at": "2026-04-09"
+    },
+    {
+      "id": 18,
+      "company_id": 9,
+      "title": "C++ разработчик",
+      "description": "Студия «СитиСолюшнс» ищет специалиста на позицию «C++ разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "C++",
+        "SQL"
+      ],
+      "active": true,
+      "price": 176370,
+      "duration_days": 90,
+      "created_at": "2026-01-30"
+    },
+    {
+      "id": 19,
+      "company_id": 9,
+      "title": "ML-инженер",
+      "description": "Студия «СитиСолюшнс» ищет специалиста на позицию «ML-инженер». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Python",
+        "Машинное обучение",
+        "Аналитическое мышление"
+      ],
+      "active": true,
+      "price": 179441,
+      "duration_days": 30,
+      "created_at": "2026-04-04"
+    },
+    {
+      "id": 20,
+      "company_id": 10,
+      "title": "ML-инженер",
+      "description": "ПАО «КодФабрика» ищет специалиста на позицию «ML-инженер». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Python",
+        "Машинное обучение",
+        "Аналитическое мышление"
+      ],
+      "active": true,
+      "price": 153408,
+      "duration_days": 90,
+      "created_at": "2026-01-20"
+    },
+    {
+      "id": 21,
+      "company_id": 10,
+      "title": "Java разработчик",
+      "description": "ПАО «КодФабрика» ищет специалиста на позицию «Java разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Java",
+        "SQL"
+      ],
+      "active": false,
+      "price": 131957,
+      "duration_days": 90,
+      "created_at": "2026-01-12"
+    },
+    {
+      "id": 22,
+      "company_id": 10,
+      "title": "Senior Java разработчик",
+      "description": "ПАО «КодФабрика» ищет специалиста на позицию «Senior Java разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Java",
+        "SQL",
+        "Аналитическое мышление"
+      ],
+      "active": false,
+      "price": 277594,
+      "duration_days": 45,
+      "created_at": "2026-04-14"
+    },
+    {
+      "id": 23,
+      "company_id": 11,
+      "title": "Senior Python разработчик",
+      "description": "ПАО «ДатаХаб» ищет специалиста на позицию «Senior Python разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Машинное обучение"
+      ],
+      "active": false,
+      "price": 256869,
+      "duration_days": 60,
+      "created_at": "2026-03-13"
+    },
+    {
+      "id": 24,
+      "company_id": 11,
+      "title": "Senior Java разработчик",
+      "description": "ПАО «ДатаХаб» ищет специалиста на позицию «Senior Java разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Java",
+        "SQL",
+        "Аналитическое мышление"
+      ],
+      "active": true,
+      "price": 233845,
+      "duration_days": 90,
+      "created_at": "2026-03-27"
+    },
+    {
+      "id": 25,
+      "company_id": 11,
+      "title": "Аналитик данных",
+      "description": "ПАО «ДатаХаб» ищет специалиста на позицию «Аналитик данных». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "SQL",
+        "Python",
+        "Аналитическое мышление"
+      ],
+      "active": false,
+      "price": 198696,
+      "duration_days": 120,
+      "created_at": "2026-01-14"
+    },
+    {
+      "id": 26,
+      "company_id": 12,
+      "title": "C++ разработчик",
+      "description": "АО «МегаПро» ищет специалиста на позицию «C++ разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "C++",
+        "SQL"
+      ],
+      "active": false,
+      "price": 140280,
+      "duration_days": 30,
+      "created_at": "2026-01-29"
+    },
+    {
+      "id": 27,
+      "company_id": 12,
+      "title": "Data Scientist",
+      "description": "АО «МегаПро» ищет специалиста на позицию «Data Scientist». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Python",
+        "Машинное обучение",
+        "SQL"
+      ],
+      "active": true,
+      "price": 192910,
+      "duration_days": 60,
+      "created_at": "2026-04-08"
+    },
+    {
+      "id": 28,
+      "company_id": 12,
+      "title": "Системный архитектор",
+      "description": "АО «МегаПро» ищет специалиста на позицию «Системный архитектор». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Java",
+        "C++",
+        "Лидерство",
+        "SQL"
+      ],
+      "active": false,
+      "price": 209643,
+      "duration_days": 120,
+      "created_at": "2026-04-19"
+    },
+    {
+      "id": 29,
+      "company_id": 12,
+      "title": "Junior Python разработчик",
+      "description": "АО «МегаПро» ищет специалиста на позицию «Junior Python разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Python"
+      ],
+      "active": true,
+      "price": 96486,
+      "duration_days": 60,
+      "created_at": "2026-04-29"
+    },
+    {
+      "id": 30,
+      "company_id": 13,
+      "title": "Senior Frontend разработчик",
+      "description": "АО «ПиксельСтар» ищет специалиста на позицию «Senior Frontend разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "JavaScript",
+        "Коммуникабельность",
+        "Лидерство"
+      ],
+      "active": false,
+      "price": 215818,
+      "duration_days": 60,
+      "created_at": "2026-02-09"
+    },
+    {
+      "id": 31,
+      "company_id": 13,
+      "title": "Data Scientist",
+      "description": "АО «ПиксельСтар» ищет специалиста на позицию «Data Scientist». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Python",
+        "Машинное обучение",
+        "SQL"
+      ],
+      "active": true,
+      "price": 120800,
+      "duration_days": 120,
+      "created_at": "2026-01-19"
+    },
+    {
+      "id": 32,
+      "company_id": 14,
+      "title": "Project Manager",
+      "description": "ПАО «Невские Технологии» ищет специалиста на позицию «Project Manager». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Управление проектами",
+        "Agile",
+        "Scrum",
+        "Лидерство",
+        "Коммуникабельность"
+      ],
+      "active": true,
+      "price": 129120,
+      "duration_days": 30,
+      "created_at": "2026-03-23"
+    },
+    {
+      "id": 33,
+      "company_id": 14,
+      "title": "Java разработчик",
+      "description": "ПАО «Невские Технологии» ищет специалиста на позицию «Java разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Java",
+        "SQL"
+      ],
+      "active": true,
+      "price": 189531,
+      "duration_days": 90,
+      "created_at": "2026-02-23"
+    },
+    {
+      "id": 34,
+      "company_id": 14,
+      "title": "ML-инженер",
+      "description": "ПАО «Невские Технологии» ищет специалиста на позицию «ML-инженер». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Python",
+        "Машинное обучение",
+        "Аналитическое мышление"
+      ],
+      "active": true,
+      "price": 140631,
+      "duration_days": 60,
+      "created_at": "2026-04-03"
+    },
+    {
+      "id": 35,
+      "company_id": 14,
+      "title": "Системный архитектор",
+      "description": "ПАО «Невские Технологии» ищет специалиста на позицию «Системный архитектор». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Java",
+        "C++",
+        "Лидерство",
+        "SQL"
+      ],
+      "active": true,
+      "price": 258148,
+      "duration_days": 45,
+      "created_at": "2026-01-07"
+    },
+    {
+      "id": 36,
+      "company_id": 15,
+      "title": "Junior Python разработчик",
+      "description": "ООО «Электрон» ищет специалиста на позицию «Junior Python разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Python"
+      ],
+      "active": false,
+      "price": 63261,
+      "duration_days": 90,
+      "created_at": "2026-02-04"
+    },
+    {
+      "id": 37,
+      "company_id": 15,
+      "title": "Scrum Master",
+      "description": "ООО «Электрон» ищет специалиста на позицию «Scrum Master». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Scrum",
+        "Agile",
+        "Коммуникабельность"
+      ],
+      "active": true,
+      "price": 183656,
+      "duration_days": 60,
+      "created_at": "2026-02-23"
+    },
+    {
+      "id": 38,
+      "company_id": 16,
+      "title": "QA инженер",
+      "description": "ООО «Меридиан» ищет специалиста на позицию «QA инженер». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Аналитическое мышление",
+        "SQL"
+      ],
+      "active": true,
+      "price": 134918,
+      "duration_days": 60,
+      "created_at": "2026-01-15"
+    },
+    {
+      "id": 39,
+      "company_id": 16,
+      "title": "Системный архитектор",
+      "description": "ООО «Меридиан» ищет специалиста на позицию «Системный архитектор». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Java",
+        "C++",
+        "Лидерство",
+        "SQL"
+      ],
+      "active": true,
+      "price": 243783,
+      "duration_days": 30,
+      "created_at": "2026-02-09"
+    },
+    {
+      "id": 40,
+      "company_id": 17,
+      "title": "Project Manager",
+      "description": "Студия «Орион» ищет специалиста на позицию «Project Manager». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Управление проектами",
+        "Agile",
+        "Scrum",
+        "Лидерство",
+        "Коммуникабельность"
+      ],
+      "active": true,
+      "price": 198554,
+      "duration_days": 60,
+      "created_at": "2026-01-27"
+    },
+    {
+      "id": 41,
+      "company_id": 17,
+      "title": "C++ разработчик",
+      "description": "Студия «Орион» ищет специалиста на позицию «C++ разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "C++",
+        "SQL"
+      ],
+      "active": false,
+      "price": 137987,
+      "duration_days": 60,
+      "created_at": "2026-02-07"
+    },
+    {
+      "id": 42,
+      "company_id": 18,
+      "title": "Python разработчик",
+      "description": "ООО «БрейнКоде» ищет специалиста на позицию «Python разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Аналитическое мышление"
+      ],
+      "active": false,
+      "price": 185193,
+      "duration_days": 45,
+      "created_at": "2026-01-23"
+    },
+    {
+      "id": 43,
+      "company_id": 18,
+      "title": "Project Manager",
+      "description": "ООО «БрейнКоде» ищет специалиста на позицию «Project Manager». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Управление проектами",
+        "Agile",
+        "Scrum",
+        "Лидерство",
+        "Коммуникабельность"
+      ],
+      "active": false,
+      "price": 189806,
+      "duration_days": 120,
+      "created_at": "2026-03-06"
+    },
+    {
+      "id": 44,
+      "company_id": 19,
+      "title": "Data Scientist",
+      "description": "ПАО «Эталон» ищет специалиста на позицию «Data Scientist». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Python",
+        "Машинное обучение",
+        "SQL"
+      ],
+      "active": true,
+      "price": 129447,
+      "duration_days": 30,
+      "created_at": "2026-04-05"
+    },
+    {
+      "id": 45,
+      "company_id": 19,
+      "title": "Scrum Master",
+      "description": "ПАО «Эталон» ищет специалиста на позицию «Scrum Master». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Scrum",
+        "Agile",
+        "Коммуникабельность"
+      ],
+      "active": true,
+      "price": 122456,
+      "duration_days": 60,
+      "created_at": "2026-01-10"
+    },
+    {
+      "id": 46,
+      "company_id": 19,
+      "title": "Системный архитектор",
+      "description": "ПАО «Эталон» ищет специалиста на позицию «Системный архитектор». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Java",
+        "C++",
+        "Лидерство",
+        "SQL"
+      ],
+      "active": true,
+      "price": 236267,
+      "duration_days": 90,
+      "created_at": "2026-04-01"
+    },
+    {
+      "id": 47,
+      "company_id": 19,
+      "title": "Аналитик данных",
+      "description": "ПАО «Эталон» ищет специалиста на позицию «Аналитик данных». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "SQL",
+        "Python",
+        "Аналитическое мышление"
+      ],
+      "active": false,
+      "price": 135096,
+      "duration_days": 45,
+      "created_at": "2026-02-11"
+    },
+    {
+      "id": 48,
+      "company_id": 20,
+      "title": "Тимлид разработки",
+      "description": "ПАО «ДигиталКорп» ищет специалиста на позицию «Тимлид разработки». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Python",
+        "Лидерство",
+        "Управление проектами"
+      ],
+      "active": false,
+      "price": 270388,
+      "duration_days": 90,
+      "created_at": "2026-01-12"
+    },
+    {
+      "id": 49,
+      "company_id": 20,
+      "title": "Senior Java разработчик",
+      "description": "ПАО «ДигиталКорп» ищет специалиста на позицию «Senior Java разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Java",
+        "SQL",
+        "Аналитическое мышление"
+      ],
+      "active": true,
+      "price": 211891,
+      "duration_days": 120,
+      "created_at": "2026-02-21"
+    },
+    {
+      "id": 50,
+      "company_id": 20,
+      "title": "Java разработчик",
+      "description": "ПАО «ДигиталКорп» ищет специалиста на позицию «Java разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Java",
+        "SQL"
+      ],
+      "active": false,
+      "price": 171873,
+      "duration_days": 60,
+      "created_at": "2026-04-06"
+    },
+    {
+      "id": 51,
+      "company_id": 20,
+      "title": "Go разработчик",
+      "description": "ПАО «ДигиталКорп» ищет специалиста на позицию «Go разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Go",
+        "SQL"
+      ],
+      "active": false,
+      "price": 163655,
+      "duration_days": 120,
+      "created_at": "2026-01-10"
+    },
+    {
+      "id": 52,
+      "company_id": 21,
+      "title": "Senior Java разработчик",
+      "description": "Агентство «ВижуалЛаб» ищет специалиста на позицию «Senior Java разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Java",
+        "SQL",
+        "Аналитическое мышление"
+      ],
+      "active": true,
+      "price": 249547,
+      "duration_days": 60,
+      "created_at": "2026-04-26"
+    },
+    {
+      "id": 53,
+      "company_id": 21,
+      "title": "Data Scientist",
+      "description": "Агентство «ВижуалЛаб» ищет специалиста на позицию «Data Scientist». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Python",
+        "Машинное обучение",
+        "SQL"
+      ],
+      "active": true,
+      "price": 139358,
+      "duration_days": 60,
+      "created_at": "2026-01-19"
+    },
+    {
+      "id": 54,
+      "company_id": 21,
+      "title": "C++ разработчик",
+      "description": "Агентство «ВижуалЛаб» ищет специалиста на позицию «C++ разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "C++",
+        "SQL"
+      ],
+      "active": true,
+      "price": 142740,
+      "duration_days": 30,
+      "created_at": "2026-04-08"
+    },
+    {
+      "id": 55,
+      "company_id": 21,
+      "title": "Senior Frontend разработчик",
+      "description": "Агентство «ВижуалЛаб» ищет специалиста на позицию «Senior Frontend разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "JavaScript",
+        "Коммуникабельность",
+        "Лидерство"
+      ],
+      "active": true,
+      "price": 262306,
+      "duration_days": 120,
+      "created_at": "2026-04-07"
+    },
+    {
+      "id": 56,
+      "company_id": 22,
+      "title": "Тимлид разработки",
+      "description": "ПАО «Логос» ищет специалиста на позицию «Тимлид разработки». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Python",
+        "Лидерство",
+        "Управление проектами"
+      ],
+      "active": false,
+      "price": 269277,
+      "duration_days": 120,
+      "created_at": "2026-03-14"
+    },
+    {
+      "id": 57,
+      "company_id": 22,
+      "title": "ML-инженер",
+      "description": "ПАО «Логос» ищет специалиста на позицию «ML-инженер». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Python",
+        "Машинное обучение",
+        "Аналитическое мышление"
+      ],
+      "active": true,
+      "price": 161436,
+      "duration_days": 90,
+      "created_at": "2026-01-09"
+    },
+    {
+      "id": 58,
+      "company_id": 22,
+      "title": "Junior Java разработчик",
+      "description": "ПАО «Логос» ищет специалиста на позицию «Junior Java разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Java"
+      ],
+      "active": false,
+      "price": 79845,
+      "duration_days": 30,
+      "created_at": "2026-03-17"
+    },
+    {
+      "id": 59,
+      "company_id": 23,
+      "title": "QA инженер",
+      "description": "ООО «СмартЛогик» ищет специалиста на позицию «QA инженер». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Аналитическое мышление",
+        "SQL"
+      ],
+      "active": true,
+      "price": 129724,
+      "duration_days": 30,
+      "created_at": "2026-02-27"
+    },
+    {
+      "id": 60,
+      "company_id": 23,
+      "title": "Senior Python разработчик",
+      "description": "ООО «СмартЛогик» ищет специалиста на позицию «Senior Python разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Машинное обучение"
+      ],
+      "active": false,
+      "price": 228331,
+      "duration_days": 30,
+      "created_at": "2026-01-10"
+    },
+    {
+      "id": 61,
+      "company_id": 23,
+      "title": "Junior Python разработчик",
+      "description": "ООО «СмартЛогик» ищет специалиста на позицию «Junior Python разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Python"
+      ],
+      "active": true,
+      "price": 98933,
+      "duration_days": 120,
+      "created_at": "2026-03-01"
+    },
+    {
+      "id": 62,
+      "company_id": 24,
+      "title": "Senior Python разработчик",
+      "description": "Группа компаний «ФронтМастер» ищет специалиста на позицию «Senior Python разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Python",
+        "SQL",
+        "Машинное обучение"
+      ],
+      "active": false,
+      "price": 238947,
+      "duration_days": 45,
+      "created_at": "2026-03-15"
+    },
+    {
+      "id": 63,
+      "company_id": 24,
+      "title": "ML-инженер",
+      "description": "Группа компаний «ФронтМастер» ищет специалиста на позицию «ML-инженер». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Python",
+        "Машинное обучение",
+        "Аналитическое мышление"
+      ],
+      "active": true,
+      "price": 199299,
+      "duration_days": 30,
+      "created_at": "2026-01-20"
+    },
+    {
+      "id": 64,
+      "company_id": 24,
+      "title": "Тимлид разработки",
+      "description": "Группа компаний «ФронтМастер» ищет специалиста на позицию «Тимлид разработки». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Python",
+        "Лидерство",
+        "Управление проектами"
+      ],
+      "active": false,
+      "price": 193566,
+      "duration_days": 60,
+      "created_at": "2026-04-18"
+    },
+    {
+      "id": 65,
+      "company_id": 24,
+      "title": "Java разработчик",
+      "description": "Группа компаний «ФронтМастер» ищет специалиста на позицию «Java разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Java",
+        "SQL"
+      ],
+      "active": true,
+      "price": 186132,
+      "duration_days": 45,
+      "created_at": "2026-01-06"
+    },
+    {
+      "id": 66,
+      "company_id": 25,
+      "title": "Тимлид разработки",
+      "description": "Студия «Гарант» ищет специалиста на позицию «Тимлид разработки». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Python",
+        "Лидерство",
+        "Управление проектами"
+      ],
+      "active": true,
+      "price": 237595,
+      "duration_days": 45,
+      "created_at": "2026-03-20"
+    },
+    {
+      "id": 67,
+      "company_id": 25,
+      "title": "Data Scientist",
+      "description": "Студия «Гарант» ищет специалиста на позицию «Data Scientist». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Python",
+        "Машинное обучение",
+        "SQL"
+      ],
+      "active": false,
+      "price": 168870,
+      "duration_days": 90,
+      "created_at": "2026-02-19"
+    },
+    {
+      "id": 68,
+      "company_id": 25,
+      "title": "ML-инженер",
+      "description": "Студия «Гарант» ищет специалиста на позицию «ML-инженер». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Python",
+        "Машинное обучение",
+        "Аналитическое мышление"
+      ],
+      "active": true,
+      "price": 198366,
+      "duration_days": 60,
+      "created_at": "2026-03-22"
+    },
+    {
+      "id": 69,
+      "company_id": 25,
+      "title": "Java разработчик",
+      "description": "Студия «Гарант» ищет специалиста на позицию «Java разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Java",
+        "SQL"
+      ],
+      "active": true,
+      "price": 163213,
+      "duration_days": 90,
+      "created_at": "2026-03-28"
+    },
+    {
+      "id": 70,
+      "company_id": 26,
+      "title": "Rust разработчик",
+      "description": "Агентство «БайтЛаб» ищет специалиста на позицию «Rust разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Rust",
+        "C++"
+      ],
+      "active": false,
+      "price": 198997,
+      "duration_days": 30,
+      "created_at": "2026-02-12"
+    },
+    {
+      "id": 71,
+      "company_id": 26,
+      "title": "Системный архитектор",
+      "description": "Агентство «БайтЛаб» ищет специалиста на позицию «Системный архитектор». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Java",
+        "C++",
+        "Лидерство",
+        "SQL"
+      ],
+      "active": true,
+      "price": 266980,
+      "duration_days": 60,
+      "created_at": "2026-02-14"
+    },
+    {
+      "id": 72,
+      "company_id": 26,
+      "title": "Junior Java разработчик",
+      "description": "Агентство «БайтЛаб» ищет специалиста на позицию «Junior Java разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Java"
+      ],
+      "active": false,
+      "price": 85687,
+      "duration_days": 30,
+      "created_at": "2026-04-01"
+    },
+    {
+      "id": 73,
+      "company_id": 27,
+      "title": "Бизнес-аналитик",
+      "description": "ООО «Радуга» ищет специалиста на позицию «Бизнес-аналитик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "SQL",
+        "Аналитическое мышление",
+        "Коммуникабельность"
+      ],
+      "active": true,
+      "price": 169372,
+      "duration_days": 45,
+      "created_at": "2026-02-12"
+    },
+    {
+      "id": 74,
+      "company_id": 27,
+      "title": "QA инженер",
+      "description": "ООО «Радуга» ищет специалиста на позицию «QA инженер». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Аналитическое мышление",
+        "SQL"
+      ],
+      "active": true,
+      "price": 132249,
+      "duration_days": 120,
+      "created_at": "2026-02-24"
+    },
+    {
+      "id": 75,
+      "company_id": 27,
+      "title": "Data Scientist",
+      "description": "ООО «Радуга» ищет специалиста на позицию «Data Scientist». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Python",
+        "Машинное обучение",
+        "SQL"
+      ],
+      "active": true,
+      "price": 122389,
+      "duration_days": 45,
+      "created_at": "2026-01-24"
+    },
+    {
+      "id": 76,
+      "company_id": 28,
+      "title": "DevOps инженер",
+      "description": "Студия «АльфаДата» ищет специалиста на позицию «DevOps инженер». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Go",
+        "Python",
+        "SQL"
+      ],
+      "active": true,
+      "price": 145166,
+      "duration_days": 45,
+      "created_at": "2026-01-18"
+    },
+    {
+      "id": 77,
+      "company_id": 28,
+      "title": "Java разработчик",
+      "description": "Студия «АльфаДата» ищет специалиста на позицию «Java разработчик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "Java",
+        "SQL"
+      ],
+      "active": false,
+      "price": 158770,
+      "duration_days": 120,
+      "created_at": "2026-01-13"
+    },
+    {
+      "id": 78,
+      "company_id": 28,
+      "title": "Бизнес-аналитик",
+      "description": "Студия «АльфаДата» ищет специалиста на позицию «Бизнес-аналитик». Работа в продуктовой команде, современный стек, поддержка наставника. Будем рады кандидатам с опытом и желанием развиваться.",
+      "required_skills": [
+        "SQL",
+        "Аналитическое мышление",
+        "Коммуникабельность"
+      ],
+      "active": true,
+      "price": 189013,
+      "duration_days": 120,
+      "created_at": "2026-02-13"
+    }
+  ],
+  "applications": [
+    {
+      "id": 1,
+      "vacancy_id": 24,
+      "user_id": 49,
+      "status": "pending",
+      "applied_at": "2026-04-06 22:00:00"
+    },
+    {
+      "id": 2,
+      "vacancy_id": 55,
+      "user_id": 34,
+      "status": "pending",
+      "applied_at": "2026-04-21 16:00:00"
+    },
+    {
+      "id": 3,
+      "vacancy_id": 35,
+      "user_id": 51,
+      "status": "pending",
+      "applied_at": "2026-04-12 04:00:00"
+    },
+    {
+      "id": 4,
+      "vacancy_id": 29,
+      "user_id": 40,
+      "status": "pending",
+      "applied_at": "2026-04-21 19:00:00"
+    },
+    {
+      "id": 5,
+      "vacancy_id": 27,
+      "user_id": 47,
+      "status": "pending",
+      "applied_at": "2026-04-17 14:00:00"
+    },
+    {
+      "id": 6,
+      "vacancy_id": 9,
+      "user_id": 38,
+      "status": "pending",
+      "applied_at": "2026-04-13 05:00:00"
+    },
+    {
+      "id": 7,
+      "vacancy_id": 69,
+      "user_id": 35,
+      "status": "pending",
+      "applied_at": "2026-04-09 10:00:00"
+    },
+    {
+      "id": 8,
+      "vacancy_id": 54,
+      "user_id": 49,
+      "status": "pending",
+      "applied_at": "2026-04-29 12:00:00"
+    },
+    {
+      "id": 9,
+      "vacancy_id": 57,
+      "user_id": 42,
+      "status": "pending",
+      "applied_at": "2026-04-20 10:00:00"
+    },
+    {
+      "id": 10,
+      "vacancy_id": 16,
+      "user_id": 44,
+      "status": "pending",
+      "applied_at": "2026-04-21 11:00:00"
+    },
+    {
+      "id": 11,
+      "vacancy_id": 59,
+      "user_id": 35,
+      "status": "pending",
+      "applied_at": "2026-04-15 16:00:00"
+    },
+    {
+      "id": 12,
+      "vacancy_id": 34,
+      "user_id": 37,
+      "status": "pending",
+      "applied_at": "2026-04-08 19:00:00"
+    },
+    {
+      "id": 13,
+      "vacancy_id": 9,
+      "user_id": 45,
+      "status": "pending",
+      "applied_at": "2026-04-13 10:00:00"
+    },
+    {
+      "id": 14,
+      "vacancy_id": 61,
+      "user_id": 44,
+      "status": "pending",
+      "applied_at": "2026-04-14 19:00:00"
+    },
+    {
+      "id": 15,
+      "vacancy_id": 29,
+      "user_id": 42,
+      "status": "pending",
+      "applied_at": "2026-04-22 17:00:00"
+    },
+    {
+      "id": 16,
+      "vacancy_id": 71,
+      "user_id": 40,
+      "status": "pending",
+      "applied_at": "2026-04-28 09:00:00"
+    },
+    {
+      "id": 17,
+      "vacancy_id": 11,
+      "user_id": 41,
+      "status": "pending",
+      "applied_at": "2026-04-13 17:00:00"
+    },
+    {
+      "id": 18,
+      "vacancy_id": 32,
+      "user_id": 31,
+      "status": "pending",
+      "applied_at": "2026-04-18 02:00:00"
+    },
+    {
+      "id": 19,
+      "vacancy_id": 66,
+      "user_id": 52,
+      "status": "pending",
+      "applied_at": "2026-04-29 21:00:00"
+    },
+    {
+      "id": 20,
+      "vacancy_id": 65,
+      "user_id": 36,
+      "status": "pending",
+      "applied_at": "2026-04-07 02:00:00"
+    },
+    {
+      "id": 21,
+      "vacancy_id": 24,
+      "user_id": 49,
+      "status": "pending",
+      "applied_at": "2026-04-15 17:00:00"
+    },
+    {
+      "id": 22,
+      "vacancy_id": 34,
+      "user_id": 40,
+      "status": "pending",
+      "applied_at": "2026-04-30 17:00:00"
+    },
+    {
+      "id": 23,
+      "vacancy_id": 14,
+      "user_id": 36,
+      "status": "pending",
+      "applied_at": "2026-04-07 08:00:00"
+    },
+    {
+      "id": 24,
+      "vacancy_id": 75,
+      "user_id": 37,
+      "status": "pending",
+      "applied_at": "2026-04-11 17:00:00"
+    },
+    {
+      "id": 25,
+      "vacancy_id": 29,
+      "user_id": 42,
+      "status": "pending",
+      "applied_at": "2026-04-13 13:00:00"
+    },
+    {
+      "id": 26,
+      "vacancy_id": 40,
+      "user_id": 39,
+      "status": "pending",
+      "applied_at": "2026-04-16 06:00:00"
+    },
+    {
+      "id": 27,
+      "vacancy_id": 34,
+      "user_id": 41,
+      "status": "pending",
+      "applied_at": "2026-04-22 12:00:00"
+    },
+    {
+      "id": 28,
+      "vacancy_id": 54,
+      "user_id": 47,
+      "status": "pending",
+      "applied_at": "2026-04-16 20:00:00"
+    },
+    {
+      "id": 29,
+      "vacancy_id": 35,
+      "user_id": 46,
+      "status": "pending",
+      "applied_at": "2026-04-24 12:00:00"
+    },
+    {
+      "id": 30,
+      "vacancy_id": 45,
+      "user_id": 40,
+      "status": "pending",
+      "applied_at": "2026-04-29 05:00:00"
+    },
+    {
+      "id": 31,
+      "vacancy_id": 16,
+      "user_id": 37,
+      "status": "pending",
+      "applied_at": "2026-04-30 15:00:00"
+    },
+    {
+      "id": 32,
+      "vacancy_id": 65,
+      "user_id": 49,
+      "status": "pending",
+      "applied_at": "2026-04-12 10:00:00"
+    },
+    {
+      "id": 33,
+      "vacancy_id": 16,
+      "user_id": 39,
+      "status": "pending",
+      "applied_at": "2026-04-24 13:00:00"
+    },
+    {
+      "id": 34,
+      "vacancy_id": 40,
+      "user_id": 37,
+      "status": "pending",
+      "applied_at": "2026-04-12 16:00:00"
+    },
+    {
+      "id": 35,
+      "vacancy_id": 61,
+      "user_id": 46,
+      "status": "pending",
+      "applied_at": "2026-04-10 02:00:00"
+    },
+    {
+      "id": 36,
+      "vacancy_id": 31,
+      "user_id": 40,
+      "status": "pending",
+      "applied_at": "2026-04-06 08:00:00"
+    },
+    {
+      "id": 37,
+      "vacancy_id": 52,
+      "user_id": 46,
+      "status": "pending",
+      "applied_at": "2026-04-25 12:00:00"
+    },
+    {
+      "id": 38,
+      "vacancy_id": 15,
+      "user_id": 35,
+      "status": "pending",
+      "applied_at": "2026-04-07 06:00:00"
+    },
+    {
+      "id": 39,
+      "vacancy_id": 19,
+      "user_id": 46,
+      "status": "pending",
+      "applied_at": "2026-04-13 03:00:00"
+    },
+    {
+      "id": 40,
+      "vacancy_id": 57,
+      "user_id": 31,
+      "status": "pending",
+      "applied_at": "2026-04-29 21:00:00"
+    },
+    {
+      "id": 41,
+      "vacancy_id": 7,
+      "user_id": 50,
+      "status": "rejected",
+      "applied_at": "2026-03-31 00:00:00"
+    },
+    {
+      "id": 42,
+      "vacancy_id": 18,
+      "user_id": 42,
+      "status": "rejected",
+      "applied_at": "2025-10-22 00:00:00"
+    },
+    {
+      "id": 43,
+      "vacancy_id": 9,
+      "user_id": 36,
+      "status": "rejected",
+      "applied_at": "2026-02-22 00:00:00"
+    },
+    {
+      "id": 44,
+      "vacancy_id": 28,
+      "user_id": 29,
+      "status": "rejected",
+      "applied_at": "2025-11-23 00:00:00"
+    },
+    {
+      "id": 45,
+      "vacancy_id": 48,
+      "user_id": 43,
+      "status": "rejected",
+      "applied_at": "2026-03-17 00:00:00"
+    },
+    {
+      "id": 46,
+      "vacancy_id": 62,
+      "user_id": 48,
+      "status": "rejected",
+      "applied_at": "2025-10-15 00:00:00"
+    },
+    {
+      "id": 47,
+      "vacancy_id": 3,
+      "user_id": 44,
+      "status": "rejected",
+      "applied_at": "2026-03-31 00:00:00"
+    },
+    {
+      "id": 48,
+      "vacancy_id": 71,
+      "user_id": 46,
+      "status": "rejected",
+      "applied_at": "2025-12-17 00:00:00"
+    },
+    {
+      "id": 49,
+      "vacancy_id": 3,
+      "user_id": 29,
+      "status": "rejected",
+      "applied_at": "2025-11-17 00:00:00"
+    },
+    {
+      "id": 50,
+      "vacancy_id": 36,
+      "user_id": 52,
+      "status": "rejected",
+      "applied_at": "2025-11-15 00:00:00"
+    },
+    {
+      "id": 51,
+      "vacancy_id": 3,
+      "user_id": 38,
+      "status": "rejected",
+      "applied_at": "2025-11-24 00:00:00"
+    },
+    {
+      "id": 52,
+      "vacancy_id": 56,
+      "user_id": 51,
+      "status": "rejected",
+      "applied_at": "2026-02-15 00:00:00"
+    },
+    {
+      "id": 53,
+      "vacancy_id": 13,
+      "user_id": 32,
+      "status": "rejected",
+      "applied_at": "2025-11-18 00:00:00"
+    },
+    {
+      "id": 54,
+      "vacancy_id": 31,
+      "user_id": 33,
+      "status": "rejected",
+      "applied_at": "2026-02-11 00:00:00"
+    },
+    {
+      "id": 55,
+      "vacancy_id": 68,
+      "user_id": 48,
+      "status": "rejected",
+      "applied_at": "2026-01-27 00:00:00"
+    },
+    {
+      "id": 56,
+      "vacancy_id": 35,
+      "user_id": 40,
+      "status": "rejected",
+      "applied_at": "2025-12-21 00:00:00"
+    },
+    {
+      "id": 57,
+      "vacancy_id": 48,
+      "user_id": 31,
+      "status": "rejected",
+      "applied_at": "2025-12-19 00:00:00"
+    },
+    {
+      "id": 58,
+      "vacancy_id": 73,
+      "user_id": 43,
+      "status": "rejected",
+      "applied_at": "2026-01-29 00:00:00"
+    },
+    {
+      "id": 59,
+      "vacancy_id": 29,
+      "user_id": 51,
+      "status": "rejected",
+      "applied_at": "2026-01-15 00:00:00"
+    },
+    {
+      "id": 60,
+      "vacancy_id": 11,
+      "user_id": 50,
+      "status": "rejected",
+      "applied_at": "2025-10-16 00:00:00"
+    },
+    {
+      "id": 61,
+      "vacancy_id": 5,
+      "user_id": 49,
+      "status": "rejected",
+      "applied_at": "2026-03-09 00:00:00"
+    },
+    {
+      "id": 62,
+      "vacancy_id": 49,
+      "user_id": 41,
+      "status": "rejected",
+      "applied_at": "2025-12-26 00:00:00"
+    },
+    {
+      "id": 63,
+      "vacancy_id": 61,
+      "user_id": 46,
+      "status": "rejected",
+      "applied_at": "2026-03-18 00:00:00"
+    },
+    {
+      "id": 64,
+      "vacancy_id": 2,
+      "user_id": 49,
+      "status": "rejected",
+      "applied_at": "2026-02-17 00:00:00"
+    },
+    {
+      "id": 65,
+      "vacancy_id": 64,
+      "user_id": 31,
+      "status": "rejected",
+      "applied_at": "2025-12-11 00:00:00"
+    },
+    {
+      "id": 66,
+      "vacancy_id": 72,
+      "user_id": 30,
+      "status": "accepted",
+      "applied_at": "2026-04-23 00:00:00"
+    },
+    {
+      "id": 67,
+      "vacancy_id": 25,
+      "user_id": 43,
+      "status": "accepted",
+      "applied_at": "2026-04-01 00:00:00"
+    },
+    {
+      "id": 68,
+      "vacancy_id": 5,
+      "user_id": 48,
+      "status": "accepted",
+      "applied_at": "2026-04-12 00:00:00"
+    },
+    {
+      "id": 69,
+      "vacancy_id": 47,
+      "user_id": 50,
+      "status": "accepted",
+      "applied_at": "2026-04-17 00:00:00"
+    },
+    {
+      "id": 70,
+      "vacancy_id": 20,
+      "user_id": 29,
+      "status": "pending",
+      "applied_at": "2026-05-07 13:38:00"
+    },
+    {
+      "id": 71,
+      "vacancy_id": 19,
+      "user_id": 29,
+      "status": "pending",
+      "applied_at": "2026-05-07 13:38:04"
+    },
+    {
+      "id": 72,
+      "vacancy_id": 68,
+      "user_id": 29,
+      "status": "pending",
+      "applied_at": "2026-05-07 13:38:35"
+    },
+    {
+      "id": 73,
+      "vacancy_id": 63,
+      "user_id": 29,
+      "status": "pending",
+      "applied_at": "2026-05-07 13:38:43"
+    },
+    {
+      "id": 74,
+      "vacancy_id": 57,
+      "user_id": 29,
+      "status": "pending",
+      "applied_at": "2026-05-07 13:38:48"
+    },
+    {
+      "id": 75,
+      "vacancy_id": 34,
+      "user_id": 29,
+      "status": "pending",
+      "applied_at": "2026-05-07 13:38:55"
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "author_id": 9,
+      "author_role": "company",
+      "author_name": "Студия «СитиСолюшнс»",
+      "target_id": 29,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Отличная техническая подготовка. Быстро вникает в задачи, охотно помогает коллегам.",
+      "created_at": "2025-12-01 17:00"
+    },
+    {
+      "id": 2,
+      "author_id": 29,
+      "author_role": "jobseeker",
+      "author_name": "Новикова Дарья Андреевна",
+      "target_id": 9,
+      "target_role": "company",
+      "rating": 5,
+      "text": "Понятные процессы, опытные коллеги, многому научился на проекте.",
+      "created_at": "2025-11-30 16:00"
+    },
+    {
+      "id": 3,
+      "author_id": 15,
+      "author_role": "company",
+      "author_name": "ООО «Электрон»",
+      "target_id": 30,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Отличная техническая подготовка. Быстро вникает в задачи, охотно помогает коллегам.",
+      "created_at": "2025-11-09 12:00"
+    },
+    {
+      "id": 4,
+      "author_id": 24,
+      "author_role": "company",
+      "author_name": "Группа компаний «ФронтМастер»",
+      "target_id": 30,
+      "target_role": "jobseeker",
+      "rating": 4,
+      "text": "Завершил проект раньше срока, качественный код, понятная документация.",
+      "created_at": "2026-03-26 16:00"
+    },
+    {
+      "id": 5,
+      "author_id": 30,
+      "author_role": "jobseeker",
+      "author_name": "Морозова Алина Павловна",
+      "target_id": 24,
+      "target_role": "company",
+      "rating": 4,
+      "text": "Понятные процессы, опытные коллеги, многому научился на проекте.",
+      "created_at": "2026-03-24 11:00"
+    },
+    {
+      "id": 6,
+      "author_id": 5,
+      "author_role": "company",
+      "author_name": "ПАО «Ромашка»",
+      "target_id": 31,
+      "target_role": "jobseeker",
+      "rating": 4,
+      "text": "Завершил проект раньше срока, качественный код, понятная документация.",
+      "created_at": "2025-07-07 19:00"
+    },
+    {
+      "id": 7,
+      "author_id": 31,
+      "author_role": "jobseeker",
+      "author_name": "Козлова Елена Павловна",
+      "target_id": 5,
+      "target_role": "company",
+      "rating": 5,
+      "text": "Профессиональный подход к работе, всё прозрачно — рекомендую.",
+      "created_at": "2025-07-14 10:00"
+    },
+    {
+      "id": 8,
+      "author_id": 5,
+      "author_role": "company",
+      "author_name": "ПАО «Ромашка»",
+      "target_id": 31,
+      "target_role": "jobseeker",
+      "rating": 4,
+      "text": "Внимательный и ответственный сотрудник, всё сдавал в срок. Будем рады работать снова.",
+      "created_at": "2025-09-28 16:00"
+    },
+    {
+      "id": 9,
+      "author_id": 31,
+      "author_role": "jobseeker",
+      "author_name": "Козлова Елена Павловна",
+      "target_id": 5,
+      "target_role": "company",
+      "rating": 5,
+      "text": "Чёткие требования и поддержка от руководителя. Спасибо за опыт!",
+      "created_at": "2025-10-02 14:00"
+    },
+    {
+      "id": 10,
+      "author_id": 28,
+      "author_role": "company",
+      "author_name": "Студия «АльфаДата»",
+      "target_id": 31,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Сильный специалист, легко справился со сложными требованиями проекта.",
+      "created_at": "2026-01-12 15:00"
+    },
+    {
+      "id": 11,
+      "author_id": 31,
+      "author_role": "jobseeker",
+      "author_name": "Козлова Елена Павловна",
+      "target_id": 28,
+      "target_role": "company",
+      "rating": 5,
+      "text": "Чёткие требования и поддержка от руководителя. Спасибо за опыт!",
+      "created_at": "2026-01-13 18:00"
+    },
+    {
+      "id": 12,
+      "author_id": 13,
+      "author_role": "company",
+      "author_name": "АО «ПиксельСтар»",
+      "target_id": 32,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Сильный специалист, легко справился со сложными требованиями проекта.",
+      "created_at": "2025-11-23 09:00"
+    },
+    {
+      "id": 13,
+      "author_id": 32,
+      "author_role": "jobseeker",
+      "author_name": "Петров Алексей Сергеевич",
+      "target_id": 13,
+      "target_role": "company",
+      "rating": 5,
+      "text": "Чёткие требования и поддержка от руководителя. Спасибо за опыт!",
+      "created_at": "2025-11-26 16:00"
+    },
+    {
+      "id": 14,
+      "author_id": 4,
+      "author_role": "company",
+      "author_name": "Агентство «Норд-Тех»",
+      "target_id": 32,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Завершил проект раньше срока, качественный код, понятная документация.",
+      "created_at": "2026-02-26 13:00"
+    },
+    {
+      "id": 15,
+      "author_id": 32,
+      "author_role": "jobseeker",
+      "author_name": "Петров Алексей Сергеевич",
+      "target_id": 4,
+      "target_role": "company",
+      "rating": 4,
+      "text": "Отличная компания: чёткие задачи, адекватный менеджмент, выплаты вовремя.",
+      "created_at": "2026-03-05 17:00"
+    },
+    {
+      "id": 16,
+      "author_id": 25,
+      "author_role": "company",
+      "author_name": "Студия «Гарант»",
+      "target_id": 33,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Внимательный и ответственный сотрудник, всё сдавал в срок. Будем рады работать снова.",
+      "created_at": "2024-12-10 08:00"
+    },
+    {
+      "id": 17,
+      "author_id": 33,
+      "author_role": "jobseeker",
+      "author_name": "Зайцева Мария Александровна",
+      "target_id": 25,
+      "target_role": "company",
+      "rating": 5,
+      "text": "Профессиональный подход к работе, всё прозрачно — рекомендую.",
+      "created_at": "2024-12-14 14:00"
+    },
+    {
+      "id": 18,
+      "author_id": 19,
+      "author_role": "company",
+      "author_name": "ПАО «Эталон»",
+      "target_id": 33,
+      "target_role": "jobseeker",
+      "rating": 4,
+      "text": "Сильный специалист, легко справился со сложными требованиями проекта.",
+      "created_at": "2025-04-08 14:00"
+    },
+    {
+      "id": 19,
+      "author_id": 33,
+      "author_role": "jobseeker",
+      "author_name": "Зайцева Мария Александровна",
+      "target_id": 19,
+      "target_role": "company",
+      "rating": 5,
+      "text": "Понятные процессы, опытные коллеги, многому научился на проекте.",
+      "created_at": "2025-04-10 13:00"
+    },
+    {
+      "id": 20,
+      "author_id": 19,
+      "author_role": "company",
+      "author_name": "ПАО «Эталон»",
+      "target_id": 33,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Внимательный и ответственный сотрудник, всё сдавал в срок. Будем рады работать снова.",
+      "created_at": "2025-08-22 16:00"
+    },
+    {
+      "id": 21,
+      "author_id": 25,
+      "author_role": "company",
+      "author_name": "Студия «Гарант»",
+      "target_id": 34,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Сильный специалист, легко справился со сложными требованиями проекта.",
+      "created_at": "2025-08-30 17:00"
+    },
+    {
+      "id": 22,
+      "author_id": 34,
+      "author_role": "jobseeker",
+      "author_name": "Морозова Наталья Александровна",
+      "target_id": 25,
+      "target_role": "company",
+      "rating": 5,
+      "text": "Профессиональный подход к работе, всё прозрачно — рекомендую.",
+      "created_at": "2025-09-03 08:00"
+    },
+    {
+      "id": 23,
+      "author_id": 20,
+      "author_role": "company",
+      "author_name": "ПАО «ДигиталКорп»",
+      "target_id": 35,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Внимательный и ответственный сотрудник, всё сдавал в срок. Будем рады работать снова.",
+      "created_at": "2025-07-03 13:00"
+    },
+    {
+      "id": 24,
+      "author_id": 35,
+      "author_role": "jobseeker",
+      "author_name": "Кузнецова Алина Павловна",
+      "target_id": 20,
+      "target_role": "company",
+      "rating": 5,
+      "text": "Чёткие требования и поддержка от руководителя. Спасибо за опыт!",
+      "created_at": "2025-07-02 17:00"
+    },
+    {
+      "id": 25,
+      "author_id": 25,
+      "author_role": "company",
+      "author_name": "Студия «Гарант»",
+      "target_id": 35,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Отлично работает в команде, инициативный, предлагает разумные улучшения.",
+      "created_at": "2025-10-26 11:00"
+    },
+    {
+      "id": 26,
+      "author_id": 35,
+      "author_role": "jobseeker",
+      "author_name": "Кузнецова Алина Павловна",
+      "target_id": 25,
+      "target_role": "company",
+      "rating": 4,
+      "text": "Отличная компания: чёткие задачи, адекватный менеджмент, выплаты вовремя.",
+      "created_at": "2025-10-30 10:00"
+    },
+    {
+      "id": 27,
+      "author_id": 20,
+      "author_role": "company",
+      "author_name": "ПАО «ДигиталКорп»",
+      "target_id": 35,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Отлично работает в команде, инициативный, предлагает разумные улучшения.",
+      "created_at": "2026-02-28 11:00"
+    },
+    {
+      "id": 28,
+      "author_id": 25,
+      "author_role": "company",
+      "author_name": "Студия «Гарант»",
+      "target_id": 36,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Отличная техническая подготовка. Быстро вникает в задачи, охотно помогает коллегам.",
+      "created_at": "2024-11-06 13:00"
+    },
+    {
+      "id": 29,
+      "author_id": 38,
+      "author_role": "jobseeker",
+      "author_name": "Новиков Андрей Алексеевич",
+      "target_id": 15,
+      "target_role": "company",
+      "rating": 5,
+      "text": "Понятные процессы, опытные коллеги, многому научился на проекте.",
+      "created_at": "2026-02-05 14:00"
+    },
+    {
+      "id": 30,
+      "author_id": 20,
+      "author_role": "company",
+      "author_name": "ПАО «ДигиталКорп»",
+      "target_id": 40,
+      "target_role": "jobseeker",
+      "rating": 3,
+      "text": "Не всегда выходил на связь, дедлайны срывались. В будущем потребуем демо чаще.",
+      "created_at": "2025-11-20 12:00"
+    },
+    {
+      "id": 31,
+      "author_id": 12,
+      "author_role": "company",
+      "author_name": "АО «МегаПро»",
+      "target_id": 40,
+      "target_role": "jobseeker",
+      "rating": 3,
+      "text": "Не всегда выходил на связь, дедлайны срывались. В будущем потребуем демо чаще.",
+      "created_at": "2026-03-03 17:00"
+    },
+    {
+      "id": 32,
+      "author_id": 40,
+      "author_role": "jobseeker",
+      "author_name": "Орлова Ирина Павловна",
+      "target_id": 12,
+      "target_role": "company",
+      "rating": 3,
+      "text": "Хорошая компания, но иногда были задержки с поставкой задач от заказчика.",
+      "created_at": "2026-03-08 17:00"
+    },
+    {
+      "id": 33,
+      "author_id": 4,
+      "author_role": "company",
+      "author_name": "Агентство «Норд-Тех»",
+      "target_id": 41,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Отлично работает в команде, инициативный, предлагает разумные улучшения.",
+      "created_at": "2026-02-12 12:00"
+    },
+    {
+      "id": 34,
+      "author_id": 41,
+      "author_role": "jobseeker",
+      "author_name": "Петров Алексей Викторович",
+      "target_id": 4,
+      "target_role": "company",
+      "rating": 5,
+      "text": "Профессиональный подход к работе, всё прозрачно — рекомендую.",
+      "created_at": "2026-02-12 11:00"
+    },
+    {
+      "id": 35,
+      "author_id": 42,
+      "author_role": "jobseeker",
+      "author_name": "Степанов Николай Алексеевич",
+      "target_id": 19,
+      "target_role": "company",
+      "rating": 5,
+      "text": "Понятные процессы, опытные коллеги, многому научился на проекте.",
+      "created_at": "2025-07-02 13:00"
+    },
+    {
+      "id": 36,
+      "author_id": 43,
+      "author_role": "jobseeker",
+      "author_name": "Морозова Анна Ивановна",
+      "target_id": 11,
+      "target_role": "company",
+      "rating": 5,
+      "text": "Понятные процессы, опытные коллеги, многому научился на проекте.",
+      "created_at": "2026-03-20 09:00"
+    },
+    {
+      "id": 37,
+      "author_id": 22,
+      "author_role": "company",
+      "author_name": "ПАО «Логос»",
+      "target_id": 44,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Завершил проект раньше срока, качественный код, понятная документация.",
+      "created_at": "2025-09-08 10:00"
+    },
+    {
+      "id": 38,
+      "author_id": 5,
+      "author_role": "company",
+      "author_name": "ПАО «Ромашка»",
+      "target_id": 45,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Внимательный и ответственный сотрудник, всё сдавал в срок. Будем рады работать снова.",
+      "created_at": "2025-08-27 12:00"
+    },
+    {
+      "id": 39,
+      "author_id": 45,
+      "author_role": "jobseeker",
+      "author_name": "Новиков Алексей Алексеевич",
+      "target_id": 5,
+      "target_role": "company",
+      "rating": 5,
+      "text": "Чёткие требования и поддержка от руководителя. Спасибо за опыт!",
+      "created_at": "2025-08-24 10:00"
+    },
+    {
+      "id": 40,
+      "author_id": 16,
+      "author_role": "company",
+      "author_name": "ООО «Меридиан»",
+      "target_id": 45,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Отлично работает в команде, инициативный, предлагает разумные улучшения.",
+      "created_at": "2026-01-07 08:00"
+    },
+    {
+      "id": 41,
+      "author_id": 45,
+      "author_role": "jobseeker",
+      "author_name": "Новиков Алексей Алексеевич",
+      "target_id": 16,
+      "target_role": "company",
+      "rating": 4,
+      "text": "Профессиональный подход к работе, всё прозрачно — рекомендую.",
+      "created_at": "2026-01-14 15:00"
+    },
+    {
+      "id": 42,
+      "author_id": 18,
+      "author_role": "company",
+      "author_name": "ООО «БрейнКоде»",
+      "target_id": 45,
+      "target_role": "jobseeker",
+      "rating": 4,
+      "text": "Хорошая работа в целом, не хватало проактивности по части коммуникации.",
+      "created_at": "2026-04-29 17:00"
+    },
+    {
+      "id": 43,
+      "author_id": 19,
+      "author_role": "company",
+      "author_name": "ПАО «Эталон»",
+      "target_id": 46,
+      "target_role": "jobseeker",
+      "rating": 4,
+      "text": "Профессионал высокого уровня. Никаких нареканий, чёткое исполнение договорённостей.",
+      "created_at": "2025-05-22 17:00"
+    },
+    {
+      "id": 44,
+      "author_id": 12,
+      "author_role": "company",
+      "author_name": "АО «МегаПро»",
+      "target_id": 46,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Отличная техническая подготовка. Быстро вникает в задачи, охотно помогает коллегам.",
+      "created_at": "2025-08-28 19:00"
+    },
+    {
+      "id": 45,
+      "author_id": 46,
+      "author_role": "jobseeker",
+      "author_name": "Попов Игорь Иванович",
+      "target_id": 12,
+      "target_role": "company",
+      "rating": 4,
+      "text": "Дружная команда, интересные проекты. Готов работать снова.",
+      "created_at": "2025-08-25 15:00"
+    },
+    {
+      "id": 46,
+      "author_id": 17,
+      "author_role": "company",
+      "author_name": "Студия «Орион»",
+      "target_id": 46,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Сильный специалист, легко справился со сложными требованиями проекта.",
+      "created_at": "2025-12-11 11:00"
+    },
+    {
+      "id": 47,
+      "author_id": 20,
+      "author_role": "company",
+      "author_name": "ПАО «ДигиталКорп»",
+      "target_id": 47,
+      "target_role": "jobseeker",
+      "rating": 4,
+      "text": "Компетентный сотрудник, но местами были задержки с согласованиями.",
+      "created_at": "2025-05-11 17:00"
+    },
+    {
+      "id": 48,
+      "author_id": 10,
+      "author_role": "company",
+      "author_name": "ПАО «КодФабрика»",
+      "target_id": 47,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Завершил проект раньше срока, качественный код, понятная документация.",
+      "created_at": "2025-10-20 13:00"
+    },
+    {
+      "id": 49,
+      "author_id": 15,
+      "author_role": "company",
+      "author_name": "ООО «Электрон»",
+      "target_id": 47,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Профессионал высокого уровня. Никаких нареканий, чёткое исполнение договорённостей.",
+      "created_at": "2026-02-23 12:00"
+    },
+    {
+      "id": 50,
+      "author_id": 15,
+      "author_role": "company",
+      "author_name": "ООО «Электрон»",
+      "target_id": 48,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Отлично работает в команде, инициативный, предлагает разумные улучшения.",
+      "created_at": "2026-01-13 19:00"
+    },
+    {
+      "id": 51,
+      "author_id": 48,
+      "author_role": "jobseeker",
+      "author_name": "Кузнецова Юлия Александровна",
+      "target_id": 15,
+      "target_role": "company",
+      "rating": 5,
+      "text": "Дружная команда, интересные проекты. Готов работать снова.",
+      "created_at": "2026-01-11 08:00"
+    },
+    {
+      "id": 52,
+      "author_id": 20,
+      "author_role": "company",
+      "author_name": "ПАО «ДигиталКорп»",
+      "target_id": 48,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Внимательный и ответственный сотрудник, всё сдавал в срок. Будем рады работать снова.",
+      "created_at": "2026-05-03 10:00"
+    },
+    {
+      "id": 53,
+      "author_id": 48,
+      "author_role": "jobseeker",
+      "author_name": "Кузнецова Юлия Александровна",
+      "target_id": 20,
+      "target_role": "company",
+      "rating": 5,
+      "text": "Понятные процессы, опытные коллеги, многому научился на проекте.",
+      "created_at": "2026-05-03 18:00"
+    },
+    {
+      "id": 54,
+      "author_id": 13,
+      "author_role": "company",
+      "author_name": "АО «ПиксельСтар»",
+      "target_id": 49,
+      "target_role": "jobseeker",
+      "rating": 4,
+      "text": "Отличная техническая подготовка. Быстро вникает в задачи, охотно помогает коллегам.",
+      "created_at": "2025-07-15 14:00"
+    },
+    {
+      "id": 55,
+      "author_id": 9,
+      "author_role": "company",
+      "author_name": "Студия «СитиСолюшнс»",
+      "target_id": 49,
+      "target_role": "jobseeker",
+      "rating": 4,
+      "text": "Завершил проект раньше срока, качественный код, понятная документация.",
+      "created_at": "2025-10-19 16:00"
+    },
+    {
+      "id": 56,
+      "author_id": 8,
+      "author_role": "company",
+      "author_name": "Группа компаний «ЭкспертЛаб»",
+      "target_id": 49,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Отличная техническая подготовка. Быстро вникает в задачи, охотно помогает коллегам.",
+      "created_at": "2026-02-19 08:00"
+    },
+    {
+      "id": 57,
+      "author_id": 20,
+      "author_role": "company",
+      "author_name": "ПАО «ДигиталКорп»",
+      "target_id": 50,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Профессионал высокого уровня. Никаких нареканий, чёткое исполнение договорённостей.",
+      "created_at": "2025-07-03 14:00"
+    },
+    {
+      "id": 58,
+      "author_id": 50,
+      "author_role": "jobseeker",
+      "author_name": "Новикова Мария Сергеевна",
+      "target_id": 20,
+      "target_role": "company",
+      "rating": 4,
+      "text": "Понятные процессы, опытные коллеги, многому научился на проекте.",
+      "created_at": "2025-07-08 12:00"
+    },
+    {
+      "id": 59,
+      "author_id": 13,
+      "author_role": "company",
+      "author_name": "АО «ПиксельСтар»",
+      "target_id": 50,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Внимательный и ответственный сотрудник, всё сдавал в срок. Будем рады работать снова.",
+      "created_at": "2025-10-21 14:00"
+    },
+    {
+      "id": 60,
+      "author_id": 50,
+      "author_role": "jobseeker",
+      "author_name": "Новикова Мария Сергеевна",
+      "target_id": 13,
+      "target_role": "company",
+      "rating": 5,
+      "text": "Чёткие требования и поддержка от руководителя. Спасибо за опыт!",
+      "created_at": "2025-10-26 12:00"
+    },
+    {
+      "id": 61,
+      "author_id": 7,
+      "author_role": "company",
+      "author_name": "АО «Прогресс»",
+      "target_id": 50,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Профессионал высокого уровня. Никаких нареканий, чёткое исполнение договорённостей.",
+      "created_at": "2026-03-22 13:00"
+    },
+    {
+      "id": 62,
+      "author_id": 51,
+      "author_role": "jobseeker",
+      "author_name": "Соловьёв Алексей Алексеевич",
+      "target_id": 21,
+      "target_role": "company",
+      "rating": 5,
+      "text": "Чёткие требования и поддержка от руководителя. Спасибо за опыт!",
+      "created_at": "2024-12-06 17:00"
+    },
+    {
+      "id": 63,
+      "author_id": 8,
+      "author_role": "company",
+      "author_name": "Группа компаний «ЭкспертЛаб»",
+      "target_id": 51,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Сильный специалист, легко справился со сложными требованиями проекта.",
+      "created_at": "2025-05-16 15:00"
+    },
+    {
+      "id": 64,
+      "author_id": 51,
+      "author_role": "jobseeker",
+      "author_name": "Соловьёв Алексей Алексеевич",
+      "target_id": 8,
+      "target_role": "company",
+      "rating": 4,
+      "text": "Понятные процессы, опытные коллеги, многому научился на проекте.",
+      "created_at": "2025-05-14 16:00"
+    },
+    {
+      "id": 65,
+      "author_id": 18,
+      "author_role": "company",
+      "author_name": "ООО «БрейнКоде»",
+      "target_id": 51,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Сильный специалист, легко справился со сложными требованиями проекта.",
+      "created_at": "2025-10-15 19:00"
+    },
+    {
+      "id": 66,
+      "author_id": 51,
+      "author_role": "jobseeker",
+      "author_name": "Соловьёв Алексей Алексеевич",
+      "target_id": 18,
+      "target_role": "company",
+      "rating": 4,
+      "text": "Чёткие требования и поддержка от руководителя. Спасибо за опыт!",
+      "created_at": "2025-10-16 08:00"
+    },
+    {
+      "id": 67,
+      "author_id": 15,
+      "author_role": "company",
+      "author_name": "ООО «Электрон»",
+      "target_id": 51,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Отличная техническая подготовка. Быстро вникает в задачи, охотно помогает коллегам.",
+      "created_at": "2026-01-20 13:00"
+    },
+    {
+      "id": 68,
+      "author_id": 6,
+      "author_role": "company",
+      "author_name": "ООО «АркТек»",
+      "target_id": 52,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Отлично работает в команде, инициативный, предлагает разумные улучшения.",
+      "created_at": "2025-07-25 08:00"
+    },
+    {
+      "id": 69,
+      "author_id": 18,
+      "author_role": "company",
+      "author_name": "ООО «БрейнКоде»",
+      "target_id": 52,
+      "target_role": "jobseeker",
+      "rating": 5,
+      "text": "Профессионал высокого уровня. Никаких нареканий, чёткое исполнение договорённостей.",
+      "created_at": "2025-12-18 08:00"
+    },
+    {
+      "id": 70,
+      "author_id": 52,
+      "author_role": "jobseeker",
+      "author_name": "Соловьёв Максим Иванович",
+      "target_id": 18,
+      "target_role": "company",
+      "rating": 5,
+      "text": "Понятные процессы, опытные коллеги, многому научился на проекте.",
+      "created_at": "2025-12-23 08:00"
+    }
+  ],
+  "next_vacancy_id": 79,
+  "next_application_id": 76,
+  "next_review_id": 71
+}
